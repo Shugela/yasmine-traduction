@@ -1,0 +1,46 @@
+---
+// Index à onglets sur la tranche : seules les lettres des rubriques de la langue affichée sont actives.
+import { getPage } from '../lib/content';
+import { localizePath, type Lang, type RouteKey } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  route: RouteKey;
+}
+const { lang, route } = Astro.props;
+const [home, services, contact, legal] = await Promise.all([
+  getPage('home', lang),
+  getPage('services', lang),
+  getPage('contact', lang),
+  getPage('legal', lang),
+]);
+const home_ = localizePath('home', lang);
+type Tab = { on: string; key: string; href: string; label: string };
+const TABS: Record<string, Tab> = {
+  A: { on: 'en fr', key: 'about', href: `${home_}#about`, label: home.about.title },
+  C: { on: 'en fr', key: 'contact', href: localizePath('contact', lang), label: contact.title },
+  I: { on: 'fr', key: 'trusted', href: `${home_}#trusted`, label: home.trusted.title },
+  L: { on: 'en', key: 'legal', href: localizePath('legal', lang), label: legal.title },
+  M: { on: 'fr', key: 'legal', href: localizePath('legal', lang), label: legal.title },
+  S: { on: 'en fr', key: 'services', href: localizePath('services', lang), label: services.title },
+  T: { on: 'en', key: 'trusted', href: `${home_}#trusted`, label: home.trusted.title },
+};
+const currentKey: Record<RouteKey, string | null> = { home: null, services: 'services', contact: 'contact', legal: 'legal', thanks: 'contact' };
+const cur = currentKey[route];
+const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+---
+<nav class="thumbs" aria-label={(await getPage('site', lang)).ui.thumbsLabel}>
+  <ol>
+    {letters.map((letter, n) => {
+      const t = TABS[letter];
+      if (!t) return <li style={`--n:${n}`} aria-hidden="true"><span class="tab">{letter}</span></li>;
+      const active = t.on.split(' ').includes(lang);
+      const isCur = active && t.key === cur;
+      return (
+        <li style={`--n:${n}`} data-on={t.on} data-key={t.key} data-current={isCur ? '' : undefined} aria-hidden={active ? undefined : 'true'}>
+          <a class="tab" href={t.href} aria-label={t.label} tabindex={active ? undefined : -1} aria-current={isCur ? 'page' : undefined}>{letter}</a>
+        </li>
+      );
+    })}
+  </ol>
+</nav>

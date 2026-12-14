@@ -1,0 +1,19 @@
+---
+// Entrée de dictionnaire : mot-vedette (1re lettre anthracite, reste bleu), catégorie, phonétique, équivalent.
+interface Props {
+  tag: 'h1' | 'h2';
+  id: string;
+  word: string;
+  gram: string;
+  phon: string;
+  eq: string;
+  otherLabel: string;
+  ast?: boolean;
+}
+const { tag: Tag, id, word, gram, phon, eq, otherLabel, ast = false } = Astro.props;
+---
+<header class="entry__head" data-reveal="print">
+  <Tag class="entry__title" id={id}><span class="hw">{word}</span>{ast && <sup class="ast" aria-hidden="true">*</sup>}</Tag>
+  <p class="entry__meta"><span class="gram">{gram}</span><span class="phon">{phon}</span></p>
+</header>
+<p class="entry__eq" data-reveal><span class="eq__tag">{otherLabel}</span> <span class="eq__w">{eq}</span></p>

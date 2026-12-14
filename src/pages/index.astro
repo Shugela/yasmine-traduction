@@ -1,6 +1,8 @@
 ---
-import { getBusiness, getPage } from '../lib/content';
+import Base from '../layouts/Base.astro';
+import { getPage } from '../lib/content';
 const home = await getPage('home', 'fr');
-const business = await getBusiness();
 ---
-<p>{home.hero.tagline} — {business.email}</p>
+<Base lang="fr" route="home" title={home.meta.title} description={home.meta.description}>
+  <h1 class="sr">{home.h1}</h1>
+</Base>

@@ -1,0 +1,78 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import Colophon from '../components/Colophon.astro';
+import Masthead from '../components/Masthead.astro';
+import Thumbs from '../components/Thumbs.astro';
+import { getBusiness, getPage } from '../lib/content';
+import type { Lang, RouteKey } from '../lib/i18n';
+import { alternates, jsonLd } from '../lib/seo';
+import '../styles/lexique.css';
+
+interface Props {
+  lang: Lang;
+  route: RouteKey;
+  title: string;
+  description: string;
+  noindex?: boolean;
+}
+const { lang, route, title, description, noindex = false } = Astro.props;
+const site = Astro.site!;
+const ui = (await getPage('site', lang)).ui;
+const business = await getBusiness();
+const svc = await getPage('services', lang);
+const keys = ['translation', 'subtitling', 'postediting'] as const;
+const ld = jsonLd(
+  business,
+  keys.map((k) => ({ name: svc.items[k].name, amount: business.rates[k].amount, unit: business.rates[k].unit })),
+  lang,
+  site,
+);
+const canonical = new URL(Astro.url.pathname, site).href;
+const alt = alternates(route, site);
+const ogImage = new URL('/og-image.png', site).href;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="fr" href={alt.fr} />
+    <link rel="alternate" hreflang="en" href={alt.en} />
+    <link rel="alternate" hreflang="x-default" href={alt.xDefault} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={business.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={lang === 'fr' ? 'fr_FR' : 'en_GB'} />
+    <meta property="og:locale:alternate" content={lang === 'fr' ? 'en_GB' : 'fr_FR'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+    <script is:inline>
+      // Les styles d'apparition ne s'appliquent que si JS tourne (contenu visible sans JS).
+      document.documentElement.classList.add('js');
+      if (!window.__ayJs) {
+        window.__ayJs = true;
+        document.addEventListener('astro:after-swap', () => document.documentElement.classList.add('js'));
+      }
+    </script>
+    <ClientRouter />
+  </head>
+  <body>
+    <a class="skip" href="#main">{ui.skip}</a>
+    <Masthead lang={lang} route={route} transition:name="mast" transition:animate="none" />
+    <Thumbs lang={lang} route={route} transition:name="thumbs" transition:animate="none" />
+    <main id="main">
+      <slot />
+    </main>
+    <Colophon lang={lang} />
+  </body>
+</html>

@@ -1,0 +1,40 @@
+---
+import { Image } from 'astro:assets';
+import monogram from '../assets/monogram-small.png';
+import { getPage } from '../lib/content';
+import { LANGS, localizePath, type Lang, type RouteKey } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  route: RouteKey;
+}
+const { lang, route } = Astro.props;
+const site = await getPage('site', lang);
+const nav: { key: RouteKey; label: string }[] = [
+  { key: 'home', label: site.nav.home },
+  { key: 'services', label: site.nav.services },
+  { key: 'contact', label: site.nav.contact },
+];
+const current = route === 'thanks' ? 'contact' : route;
+---
+<header class="mast">
+  <a class="mast__mono" href={localizePath('home', lang)}><Image src={monogram} alt="AYasmine Translation" width={46} height={44} loading="eager" /></a>
+  <nav class="mast__nav" id="menu" aria-label={site.ui.navLabel}>
+    <ul>
+      {nav.map((n) => (
+        <li><a href={localizePath(n.key, lang)} aria-current={n.key === current ? 'page' : undefined}>{n.label}</a></li>
+      ))}
+    </ul>
+  </nav>
+  <div class="langs" role="group" aria-label={site.ui.langLabel}>
+    {LANGS.map((l, i) => (
+      <Fragment>
+        {i > 0 && <span aria-hidden="true">/</span>}
+        <a href={localizePath(route, l)} hreflang={l} lang={l} data-lang-switch={l} aria-current={l === lang ? 'true' : undefined}>{l.toUpperCase()}</a>
+      </Fragment>
+    ))}
+  </div>
+  <button class="mast__burger" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="burger" aria-hidden="true"><i></i><i></i></span><span class="mast__burger-label">{site.ui.menu}</span>
+  </button>
+</header>

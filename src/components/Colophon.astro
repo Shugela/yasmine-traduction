@@ -1,0 +1,27 @@
+---
+import { Image } from 'astro:assets';
+import signature from '../assets/monogram-signature.png';
+import { getBusiness, getPage } from '../lib/content';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const site = await getPage('site', lang);
+const b = await getBusiness();
+---
+<footer class="colophon">
+  <div class="colophon__in">
+    <a class="colophon__mono" href={localizePath('home', lang)}><Image src={signature} alt={b.name} width={128} height={107} /></a>
+    <address class="colophon__addr">
+      <a href={`mailto:${b.email}`}>{b.email}</a>
+      <a href={b.phoneHref}>{b.phone}</a>
+    </address>
+    <p class="colophon__siret"><span>{site.footer.siret}</span> <span class="num">{b.siret}</span></p>
+    <ul class="colophon__links">
+      <li><a href={b.cgu} target="_blank" rel="noopener">{site.footer.terms}</a></li>
+      <li><a href={localizePath('legal', lang)}>{site.footer.legal}</a></li>
+    </ul>
+  </div>
+</footer>
