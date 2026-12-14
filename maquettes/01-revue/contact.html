@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — AYasmine Translation</title>
+<script>document.documentElement.classList.add('js');setTimeout(function(){var h=document.documentElement;if(!h.classList.contains('ready'))h.classList.remove('js');},3000);</script>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead page">
+  <div class="mh-top">
+    <a class="mh-mono" href="index.html"><img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44"></a>
+    <div class="mh-right">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links"><span data-i18n="rev.menu"></span><span class="menu-ico" aria-hidden="true"></span></button>
+      <nav>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home"></a></li>
+          <li><a href="services.html" data-i18n="nav.services"></a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact"></a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" aria-label="FR / EN">
+        <button type="button" data-set-lang="fr" lang="fr">FR</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+  <p class="mh-run label"><span>AYasmine Translation <span aria-hidden="true">—</span> <span data-i18n="rev.issue"></span></span><span data-i18n="nav.contact"></span></p>
+</header>
+<main id="main" class="page">
+  <section class="sec" aria-labelledby="contact-title">
+    <div class="letter">
+      <div class="letter-head" data-col>
+        <div class="title-row">
+          <h1 id="contact-title" class="title" data-i18n="contact.title"></h1>
+        </div>
+        <p class="standfirst" data-reveal data-i18n="contact.subtitle"></p>
+        <dl class="address label" data-reveal style="--rd:120ms">
+          <div><dt data-i18n="rev.to"></dt><dd><a href="mailto:ayasminetranslation@gmail.com">ayasminetranslation@gmail.com</a></dd></div>
+          <div><dt data-i18n="rev.tel"></dt><dd><a href="tel:+33749450467">(+33) 7 49 45 04 67</a></dd></div>
+        </dl>
+      </div>
+      <div class="letter-body" data-col>
+        <form class="form" action="#" method="post">
+          <div class="field" data-reveal style="--rd:80ms">
+            <label class="label" for="f-name" data-i18n="contact.name"></label>
+            <div class="field-box"><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          </div>
+          <div class="field" data-reveal style="--rd:160ms">
+            <label class="label" for="f-email" data-i18n="contact.email"></label>
+            <div class="field-box"><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="field" data-reveal style="--rd:240ms">
+            <label class="label" for="f-type" data-i18n="contact.type"></label>
+            <div class="field-box field-select">
+              <select id="f-type" name="type">
+                <option value="translation" data-i18n="contact.type.translation"></option>
+                <option value="subtitling" data-i18n="contact.type.subtitling"></option>
+                <option value="postediting" data-i18n="contact.type.postediting"></option>
+                <option value="other" data-i18n="contact.type.other"></option>
+              </select>
+            </div>
+          </div>
+          <div class="field" data-reveal style="--rd:320ms">
+            <label class="label" for="f-message" data-i18n="contact.message"></label>
+            <div class="field-box"><textarea id="f-message" name="message" rows="6" required></textarea></div>
+          </div>
+          <div class="form-foot" data-reveal style="--rd:400ms">
+            <button class="btn" type="submit"><span data-i18n="contact.send"></span><span class="arr" aria-hidden="true">→</span></button>
+          </div>
+        </form>
+        <p class="sent" role="status" tabindex="-1" hidden data-i18n="contact.sent"></p>
+      </div>
+    </div>
+    <p class="folio label"><span data-i18n="contact.title"></span><span class="folio-n">05</span></p>
+  </section>
+</main>
+<footer class="colophon page">
+  <div class="colophon-inner">
+    <a class="colophon-sig" href="index.html"><img src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107"></a>
+    <div class="colophon-contact label">
+      <a href="mailto:ayasminetranslation@gmail.com">ayasminetranslation@gmail.com</a>
+      <a href="tel:+33749450467">(+33) 7 49 45 04 67</a>
+    </div>
+    <p class="colophon-siret label"><span class="siret-l" data-i18n="footer.siret"></span><span class="siret-n">919 892 448 00029</span></p>
+    <p class="colophon-links label">
+      <a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms"></a>
+      <a href="mentions-legales.html" data-i18n="footer.legal"></a>
+    </p>
+  </div>
+</footer>
+<script src="../shared/i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

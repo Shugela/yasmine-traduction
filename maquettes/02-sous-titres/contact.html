@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · AYasmine Translation</title>
+<script>
+  (function (d) {
+    d.classList.add('js');
+    try { if (sessionStorage.getItem('ay-cut')) { d.classList.add('from-cut'); sessionStorage.removeItem('ay-cut'); } } catch (e) {}
+    setTimeout(function () { if (!window.AYM) d.classList.remove('js'); }, 2500);
+  })(document.documentElement);
+</script>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Aller au contenu</a>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="nav__mono" href="index.html"><img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44"></a>
+    <nav class="nav__menu" id="menu" data-i18n-aria="ui.nav" aria-label="Navigation">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span data-i18n="ui.menu">Menu</span></button>
+    <div class="lang" role="group" data-i18n-aria="ui.lang" aria-label="Langue">
+      <button type="button" data-set-lang="fr" lang="fr">FR</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="srtfile">
+
+    <header class="srtb" data-cue>
+      <p class="cue" aria-hidden="true"><span class="cue__n">1</span><span class="cue__tc">00:00:00,000 --&gt; 00:00:03,560</span></p>
+      <h1 class="title" data-i18n="contact.title">Me contacter</h1>
+      <p class="srt-sub rv" data-i18n="contact.subtitle"></p>
+    </header>
+
+    <form class="srt" action="#" method="post">
+      <div class="srtb rv" data-cue>
+        <p class="cue" aria-hidden="true"><span class="cue__n">2</span><span class="cue__tc">00:00:04,000 --&gt; 00:00:05,600</span></p>
+        <label class="field-label" for="f-name" data-i18n="contact.name">Nom</label>
+        <input class="field" id="f-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="srtb rv" data-cue>
+        <p class="cue" aria-hidden="true"><span class="cue__n">3</span><span class="cue__tc">00:00:06,000 --&gt; 00:00:07,600</span></p>
+        <label class="field-label" for="f-email" data-i18n="contact.email">E-mail</label>
+        <input class="field" id="f-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="srtb rv" data-cue>
+        <p class="cue" aria-hidden="true"><span class="cue__n">4</span><span class="cue__tc">00:00:08,000 --&gt; 00:00:09,600</span></p>
+        <label class="field-label" for="f-type" data-i18n="contact.type">Type de demande</label>
+        <span class="select">
+          <select class="field" id="f-type" name="type" required>
+            <option value="" disabled selected data-i18n="ui.choose">Choisir</option>
+            <option value="translation" data-i18n="contact.type.translation">Devis traduction</option>
+            <option value="subtitling" data-i18n="contact.type.subtitling">Devis sous-titrage</option>
+            <option value="postediting" data-i18n="contact.type.postediting">Devis post-édition</option>
+            <option value="other" data-i18n="contact.type.other">Collaboration / autre</option>
+          </select>
+        </span>
+      </div>
+      <div class="srtb rv" data-cue>
+        <p class="cue" aria-hidden="true"><span class="cue__n">5</span><span class="cue__tc">00:00:10,000 --&gt; 00:00:13,200</span></p>
+        <label class="field-label" for="f-msg" data-i18n="contact.message">Comment puis-je vous aider ?</label>
+        <textarea class="field" id="f-msg" name="message" rows="6" required></textarea>
+      </div>
+      <div class="srtb rv" data-cue>
+        <p class="cue" aria-hidden="true"><span class="cue__n">6</span><span class="cue__tc">00:00:13,600 --&gt; 00:00:15,200</span></p>
+        <div class="srt__end">
+          <button class="btn" type="submit"><span data-i18n="contact.send">Envoyer</span></button>
+          <p class="srt__sent" role="status"></p>
+        </div>
+      </div>
+    </form>
+
+  </div>
+</main>
+
+<footer class="foot" data-cue>
+  <div class="wrap foot__in">
+    <p class="cue" aria-hidden="true"><span class="cue__n">7</span><span class="cue__tc">00:00:41,280 --&gt; 00:00:44,600</span></p>
+    <img class="foot__sig" src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107" loading="lazy">
+    <address class="foot__contact">
+      <a href="mailto:ayasminetranslation@gmail.com" data-info="email">ayasminetranslation@gmail.com</a>
+      <a href="tel:+33749450467" data-info="phone">(+33) 7 49 45 04 67</a>
+    </address>
+    <p class="foot__siret"><span data-i18n="footer.siret">SIRET</span><span data-info="siret">919 892 448 00029</span></p>
+    <ul class="foot__links">
+      <li><a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms">CGU</a></li>
+      <li><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="tl" aria-hidden="true">
+  <div class="tl__track"><div class="tl__fill"></div></div>
+  <p class="tl__read"><span class="tl__n">1</span><span class="tl__tc">00:00:00,000</span></p>
+</div>
+
+<script src="../shared/i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

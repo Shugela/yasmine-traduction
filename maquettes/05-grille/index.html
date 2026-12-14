@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AYasmine Translation</title>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (sessionStorage.getItem('ay05-wipe') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('wipe-in');
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+  <a class="skip" href="#main" data-i18n="g.skip"></a>
+
+  <div class="wrap gl gridlines" aria-hidden="true">
+    <span style="--i:0"></span>
+    <span style="--i:1"></span>
+    <span style="--i:2"></span>
+    <span style="--i:3"></span>
+    <span style="--i:4"></span>
+    <span style="--i:5"></span>
+    <span style="--i:6"></span>
+    <span style="--i:7"></span>
+    <span style="--i:8"></span>
+    <span style="--i:9"></span>
+    <span style="--i:10"></span>
+    <span style="--i:11"></span>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a class="nav__mono" href="index.html">
+        <img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44">
+      </a>
+      <nav class="nav__links" id="nav-links" data-i18n-aria="g.nav">
+        <a href="index.html" aria-current="page"><span data-i18n="nav.home"></span></a>
+        <a href="services.html"><span data-i18n="nav.services"></span></a>
+        <a href="contact.html"><span data-i18n="nav.contact"></span></a>
+      </nav>
+      <div class="nav__end">
+        <div class="lang" role="group" data-i18n-aria="g.lang">
+          <button type="button" data-set-lang="fr">FR</button><span class="lang__sep" aria-hidden="true">/</span><button type="button" data-set-lang="en">EN</button>
+        </div>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="nav__toggle-bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="nav__toggle-txt" data-i18n="g.menu"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero__in">
+        <h1 class="hero__logo rv">
+          <img src="../assets/logo-full.png" alt="AYasmine Translation" width="738" height="144">
+        </h1>
+        <p class="hero__tag rv" style="--d:3" data-i18n="hero.tagline"></p>
+        <a class="hero__down rv" style="--d:5" href="#about">
+          <span class="hero__circle"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+          <span class="hero__down-txt" data-i18n="hero.scroll"></span>
+        </a>
+        <figure class="hero__img rv rv--slow" style="--d:1">
+          <img src="../assets/books.jpg" alt="" width="518" height="736">
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec sec--about" id="about" data-rail>
+      <div class="wrap">
+        <div class="rail" aria-hidden="true">
+          <div class="rail__in">
+            <p class="rail__num">01</p>
+            <p class="rail__of">/ 02</p>
+            <span class="rail__bar"><i></i></span>
+          </div>
+        </div>
+        <div class="body">
+          <h2 class="t-title rv" data-i18n="about.title"></h2>
+          <div class="about__photo rv">
+            <span class="lbl" data-i18n="about.photo"></span>
+          </div>
+          <div class="about__text rv" style="--d:1">
+            <p data-i18n="about.text"></p>
+          </div>
+          <div class="quals rv" style="--d:2">
+            <h3 class="lbl lbl--strong" data-i18n="about.qualifications"></h3>
+            <ul class="quals__list">
+              <li data-i18n="about.master"></li>
+              <li data-i18n="about.bachelor"></li>
+            </ul>
+          </div>
+          <div class="univ rv" style="--d:3">
+            <img src="../assets/univ-orleans.png" alt="Université d’Orléans" width="276" height="262" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap band rv">
+        <p class="band__lbl lbl" data-i18n="about.tools"></p>
+        <div class="marquee" tabindex="0" role="region" data-i18n-aria="about.tools">
+          <div class="marquee__track">
+            <ul class="marquee__set">
+              <li><img src="../assets/tool-trados.png" alt="Trados" width="218" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-subtitle-workshop.png" alt="Subtitle Workshop" width="90" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-aegisub.png" alt="Aegisub" width="196" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-memoq.png" alt="memoQ" width="198" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-omegat.png" alt="OmegaT" width="110" height="128" loading="lazy"></li>
+            </ul>
+            <ul class="marquee__set" aria-hidden="true">
+              <li><img src="../assets/tool-trados.png" alt="" width="218" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-subtitle-workshop.png" alt="" width="90" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-aegisub.png" alt="" width="196" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-memoq.png" alt="" width="198" height="128" loading="lazy"></li>
+              <li><img src="../assets/tool-omegat.png" alt="" width="110" height="128" loading="lazy"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--trusted" id="trusted" data-rail>
+      <div class="wrap">
+        <div class="rail" aria-hidden="true">
+          <div class="rail__in">
+            <p class="rail__num">02</p>
+            <p class="rail__of">/ 02</p>
+            <span class="rail__bar"><i></i></span>
+          </div>
+        </div>
+        <div class="body">
+          <h2 class="t-title rv" data-i18n="trusted.title"></h2>
+          <ul class="clients rv">
+            <li class="client"><img src="../assets/client-acolad.png" alt="acolad" width="342" height="130" loading="lazy"></li>
+            <li class="client"><img src="../assets/client-editions-discovery.png" alt="Editions Discovery" width="312" height="130" loading="lazy"></li>
+            <li class="client"><img src="../assets/client-199.png" alt="1.99" width="216" height="130" loading="lazy"></li>
+          </ul>
+          <figure class="quote rv" style="--d:1">
+            <blockquote>
+              <p data-i18n="trusted.quote"></p>
+            </blockquote>
+            <figcaption>
+              <span class="quote__note lbl" data-i18n="trusted.quote.note" hidden></span>
+              <span class="quote__author" data-i18n="trusted.author"></span>
+              <span class="quote__role" data-i18n="trusted.role"></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <a class="foot__mono" href="index.html">
+        <img src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107">
+      </a>
+      <div class="foot__contact">
+        <a href="mailto:ayasminetranslation@gmail.com">ayasminetranslation@gmail.com</a>
+        <a href="tel:+33749450467">(+33) 7 49 45 04 67</a>
+      </div>
+      <p class="foot__siret"><span class="foot__key" data-i18n="footer.siret"></span> <span class="tnum">919 892 448 00029</span></p>
+      <ul class="foot__links">
+        <li><a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms"></a></li>
+        <li><a href="mentions-legales.html" data-i18n="footer.legal"></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="wipe" aria-hidden="true">
+    <div class="wrap gl wipe__grid">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

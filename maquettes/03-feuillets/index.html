@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AYasmine Translation</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main" data-i18n="nav.skip">Aller au contenu</a>
+
+  <header class="nav">
+    <a class="nav__mono" href="index.html"><img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44"></a>
+    <nav class="nav__links" id="menu" aria-label="Navigation principale" data-i18n-aria="nav.label">
+      <ul>
+        <li><a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue" data-i18n-aria="nav.lang">
+      <button type="button" data-set-lang="fr">FR</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en">EN</button>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <span data-i18n="nav.menu">Menu</span><span class="nav__bars" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <div class="page">
+    <main id="main" class="stack">
+
+      <!-- Feuille 0 : le bureau, la photo, le logo posé dessus -->
+      <section class="sheet sheet--hero" aria-labelledby="hero-title">
+        <div class="hero">
+          <figure class="hero__photo">
+            <img src="../assets/books.jpg" alt="" width="518" height="736">
+          </figure>
+          <div class="hero__card-wrap">
+            <div class="hero__card" data-flip>
+              <h1 class="hero__logo" id="hero-title"><img src="../assets/logo-full.png" alt="AYasmine Translation" width="738" height="144"></h1>
+              <p class="hero__tagline" data-i18n="hero.tagline">Traduction – Sous-titrage – Adaptation</p>
+            </div>
+          </div>
+          <a class="hero__down" href="#about" aria-label="Découvrir" data-i18n-aria="hero.scroll">
+            <svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true" focusable="false">
+              <circle cx="28" cy="28" r="26.75" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <g class="hero__arrow">
+                <path d="M28 16.5v22M19.5 30.5 28 39l8.5-8.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Feuille 1 : à propos -->
+      <section class="sheet" id="about" data-tilt="1.2" aria-labelledby="about-title">
+        <div class="paper paper--white paper--about" data-flip>
+          <h2 class="title" id="about-title" data-i18n="about.title" data-reveal>À propos</h2>
+
+          <div class="about">
+            <figure class="portrait" data-reveal="slip">
+              <svg class="portrait__clip" viewBox="0 0 24 64" width="24" height="64" aria-hidden="true" focusable="false">
+                <path d="M7 20v27a5 5 0 0 0 10 0V9a7 7 0 0 0-14 0v41a9 9 0 0 0 18 0V22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              <div class="portrait__ph"><span data-i18n="about.photo">Photo à venir</span></div>
+            </figure>
+
+            <div class="about__body">
+              <p class="about__text" data-i18n="about.text" data-reveal>Je suis une traductrice passionnée. Mon amour des langues me pousse à être très méticuleuse. Je suis aussi très flexible : au fil des années, je me suis essayée à de nombreux types de documents, en particulier pendant mes études, ce qui m'a donné de solides compétences de recherche et l'envie de m'attaquer à presque n'importe quel sujet. Je suis très attentive aux détails et je m'attache à faire passer le message avec précision, clarté et sensibilité culturelle.</p>
+
+              <div class="quals" data-reveal>
+                <div class="quals__note">
+                  <svg class="quals__pin" viewBox="0 0 18 18" width="18" height="18" aria-hidden="true" focusable="false">
+                    <circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-opacity=".3"/>
+                    <circle cx="9" cy="9" r="4.5" fill="currentColor"/>
+                  </svg>
+                  <h3 class="label label--strong" data-i18n="about.qualifications">Diplômes</h3>
+                  <ul class="quals__list">
+                    <li data-i18n="about.master">Master Traduction et communication multilingue</li>
+                    <li data-i18n="about.bachelor">Licence Langues étrangères appliquées</li>
+                  </ul>
+                </div>
+                <div class="quals__plate">
+                  <img src="../assets/univ-orleans.png" alt="Université d'Orléans" width="276" height="262">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tools">
+            <h3 class="label label--strong" data-i18n="about.tools" data-reveal>Outils</h3>
+            <ul class="tools__row">
+              <li data-reveal style="--i:0"><img src="../assets/tool-trados.png" alt="RWS Trados" width="218" height="128"></li>
+              <li data-reveal style="--i:1"><img src="../assets/tool-subtitle-workshop.png" alt="Subtitle Workshop" width="90" height="128"></li>
+              <li data-reveal style="--i:2"><img src="../assets/tool-aegisub.png" alt="Aegisub" width="196" height="128"></li>
+              <li data-reveal style="--i:3"><img src="../assets/tool-memoq.png" alt="memoQ" width="198" height="128"></li>
+              <li data-reveal style="--i:4"><img src="../assets/tool-omegat.png" alt="OmegaT" width="110" height="128"></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feuille 2 : ils m'ont fait confiance -->
+      <section class="sheet" id="trusted" data-tilt="-1" aria-labelledby="trusted-title">
+        <div class="paper paper--bg" data-flip>
+          <h2 class="title" id="trusted-title" data-i18n="trusted.title" data-reveal>Ils m'ont fait confiance</h2>
+
+          <div class="trusted">
+            <ul class="stamps">
+              <li data-reveal style="--i:0"><div class="stamp" style="--r:-3deg"><img src="../assets/client-acolad.png" alt="acolad" width="342" height="130"></div></li>
+              <li data-reveal style="--i:1"><div class="stamp" style="--r:2.2deg;--x:18%"><img src="../assets/client-editions-discovery.png" alt="Editions Discovery" width="312" height="130"></div></li>
+              <li data-reveal style="--i:2"><div class="stamp" style="--r:-1.4deg;--x:6%"><img src="../assets/client-199.png" alt="1.99" width="216" height="130"></div></li>
+            </ul>
+
+            <figure class="letter" data-reveal>
+              <blockquote class="letter__quote">
+                <p data-i18n="trusted.quote">« Yasmine était chargée de missions de révision, de traduction et d'analyse. Elle a assumé ses responsabilités avec très peu d'encadrement. Le poste demandait de la recherche et la capacité de travailler en autonomie. Réussir à ce poste exigeait un engagement fort, de la rigueur et du sérieux, des qualités dont Yasmine a largement fait preuve. Je suis heureux de la recommander et je peux témoigner non seulement de ses compétences en révision et en traduction, mais aussi de son éthique de travail, de sa culture et de son professionnalisme. »</p>
+              </blockquote>
+              <p class="letter__note label" data-i18n="trusted.quote.note">Traduit de l'anglais</p>
+              <figcaption class="letter__sign">
+                <span class="letter__name" data-i18n="trusted.author">Steve Dawn</span>
+                <span class="letter__rule" aria-hidden="true"></span>
+                <span class="letter__role label" data-i18n="trusted.role">Regional Editor Supervisor &amp; Managing Editor, Discovery Publisher</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="foot">
+      <div class="foot__inner">
+        <img class="foot__sig" src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107">
+        <address class="foot__contact">
+          <a href="mailto:ayasminetranslation@gmail.com">ayasminetranslation@gmail.com</a>
+          <a href="tel:+33749450467">(+33) 7 49 45 04 67</a>
+        </address>
+        <p class="foot__siret"><span data-i18n="footer.siret">SIRET</span> <span class="num">919 892 448 00029</span></p>
+        <ul class="foot__links">
+          <li><a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms">CGU</a></li>
+          <li><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a></li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

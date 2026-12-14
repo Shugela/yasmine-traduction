@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales · AYasmine Translation</title>
+<script>
+  (function (d) {
+    d.classList.add('js');
+    try { if (sessionStorage.getItem('ay-cut')) { d.classList.add('from-cut'); sessionStorage.removeItem('ay-cut'); } } catch (e) {}
+    setTimeout(function () { if (!window.AYM) d.classList.remove('js'); }, 2500);
+  })(document.documentElement);
+</script>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Aller au contenu</a>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="nav__mono" href="index.html"><img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44"></a>
+    <nav class="nav__menu" id="menu" data-i18n-aria="ui.nav" aria-label="Navigation">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span data-i18n="ui.menu">Menu</span></button>
+    <div class="lang" role="group" data-i18n-aria="ui.lang" aria-label="Langue">
+      <button type="button" data-set-lang="fr" lang="fr">FR</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="srtfile">
+
+    <header class="srtb" data-cue>
+      <p class="cue" aria-hidden="true"><span class="cue__n">1</span><span class="cue__tc">00:00:00,000 --&gt; 00:00:03,560</span></p>
+      <h1 class="title" data-i18n="legal.title">Mentions légales</h1>
+    </header>
+
+    <section class="srtb rv" data-cue aria-labelledby="l-editor">
+      <p class="cue" aria-hidden="true"><span class="cue__n">2</span><span class="cue__tc">00:00:04,000 --&gt; 00:00:06,400</span></p>
+      <h2 class="legal-h" id="l-editor" data-i18n="legal.editor.h">Éditrice du site</h2>
+      <p class="legal-p" data-i18n="legal.editor.p"></p>
+    </section>
+    <section class="srtb rv" data-cue aria-labelledby="l-host">
+      <p class="cue" aria-hidden="true"><span class="cue__n">3</span><span class="cue__tc">00:00:06,800 --&gt; 00:00:08,400</span></p>
+      <h2 class="legal-h" id="l-host" data-i18n="legal.host.h">Hébergement</h2>
+      <p class="legal-p" data-i18n="legal.host.p"></p>
+    </section>
+    <section class="srtb rv" data-cue aria-labelledby="l-ip">
+      <p class="cue" aria-hidden="true"><span class="cue__n">4</span><span class="cue__tc">00:00:08,800 --&gt; 00:00:11,200</span></p>
+      <h2 class="legal-h" id="l-ip" data-i18n="legal.ip.h">Propriété intellectuelle</h2>
+      <p class="legal-p" data-i18n="legal.ip.p"></p>
+    </section>
+    <section class="srtb rv" data-cue aria-labelledby="l-data">
+      <p class="cue" aria-hidden="true"><span class="cue__n">5</span><span class="cue__tc">00:00:11,600 --&gt; 00:00:14,000</span></p>
+      <h2 class="legal-h" id="l-data" data-i18n="legal.data.h">Données personnelles</h2>
+      <p class="legal-p" data-i18n="legal.data.p"></p>
+    </section>
+    <div class="srtb rv" data-cue>
+      <p class="cue" aria-hidden="true"><span class="cue__n">6</span><span class="cue__tc">00:00:14,400 --&gt; 00:00:15,600</span></p>
+      <p><a class="back" href="index.html"><span aria-hidden="true">←</span><span data-i18n="legal.back">Retour à l'accueil</span></a></p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="foot" data-cue>
+  <div class="wrap foot__in">
+    <p class="cue" aria-hidden="true"><span class="cue__n">7</span><span class="cue__tc">00:00:41,280 --&gt; 00:00:44,600</span></p>
+    <img class="foot__sig" src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107" loading="lazy">
+    <address class="foot__contact">
+      <a href="mailto:ayasminetranslation@gmail.com" data-info="email">ayasminetranslation@gmail.com</a>
+      <a href="tel:+33749450467" data-info="phone">(+33) 7 49 45 04 67</a>
+    </address>
+    <p class="foot__siret"><span data-i18n="footer.siret">SIRET</span><span data-info="siret">919 892 448 00029</span></p>
+    <ul class="foot__links">
+      <li><a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms">CGU</a></li>
+      <li><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="tl" aria-hidden="true">
+  <div class="tl__track"><div class="tl__fill"></div></div>
+  <p class="tl__read"><span class="tl__n">1</span><span class="tl__tc">00:00:00,000</span></p>
+</div>
+
+<script src="../shared/i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

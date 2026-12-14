@@ -1,0 +1,53 @@
+/* Charte AYasmine Translation — valeurs relevées au pixel sur le canvas. Ne pas modifier. */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@font-face {
+  font-family: 'Glacial Indifference';
+  src: url('../assets/fonts/GlacialIndifference-Regular.woff') format('woff');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Glacial Indifference';
+  src: url('../assets/fonts/GlacialIndifference-Bold.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* Couleurs de la charte (exactes) */
+  --ay-bg: #E6E4E1;        /* fond général */
+  --ay-navy: #00357A;      /* titres, accents, icône du logo */
+  --ay-ink: #2C2C2C;       /* anthracite : 1re lettre des titres, texte */
+  --ay-sky: #CAE2FF;       /* cartes services, champs du formulaire */
+  --ay-button: #1F286C;    /* bordure et texte des boutons */
+  --ay-muted: #78828C;     /* liens de menu inactifs */
+  --ay-photo: #C8D1D9;     /* emplacement photo portrait */
+  --ay-white: #FFFFFF;     /* fond des boutons */
+
+  /* Polices de la charte */
+  --ay-serif: 'Playfair Display', Georgia, serif;
+  --ay-sans: 'Glacial Indifference', 'Futura', 'Century Gothic', sans-serif;
+
+  /* Mouvement : opacity/transform uniquement */
+  --ay-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ay-ease-sharp: cubic-bezier(0.4, 0, 0.2, 1);
+  --ay-fast: 180ms;
+  --ay-normal: 350ms;
+  --ay-slow: 600ms;
+  --ay-crawl: 1000ms;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 150ms !important;
+    scroll-behavior: auto !important;
+  }
+}

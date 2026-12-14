@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AYasmine Translation</title>
+<script>
+  (function (d) {
+    d.classList.add('js');
+    try { if (sessionStorage.getItem('ay-cut')) { d.classList.add('from-cut'); sessionStorage.removeItem('ay-cut'); } } catch (e) {}
+    setTimeout(function () { if (!window.AYM) d.classList.remove('js'); }, 2500);
+  })(document.documentElement);
+</script>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Aller au contenu</a>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="nav__mono" href="index.html"><img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44"></a>
+    <nav class="nav__menu" id="menu" data-i18n-aria="ui.nav" aria-label="Navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span data-i18n="ui.menu">Menu</span></button>
+    <div class="lang" role="group" data-i18n-aria="ui.lang" aria-label="Langue">
+      <button type="button" data-set-lang="fr" lang="fr">FR</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" data-cue>
+    <div class="frame">
+      <div class="band band--top">
+        <p class="cue" aria-hidden="true"><span class="cue__n">1</span><span class="cue__tc">00:00:00,000 --&gt; 00:00:09,840</span></p>
+      </div>
+      <div class="scope">
+        <img src="../assets/books.jpg" alt="" width="518" height="736">
+      </div>
+      <div class="band band--bottom">
+        <p class="st" aria-hidden="true">
+          <span class="st__line" data-i18n="st.fr">Traduction – Sous-titrage – Adaptation</span>
+          <span class="st__line" data-i18n="st.en">Translation – Subtitling – Adaptation</span>
+        </p>
+      </div>
+    </div>
+    <div class="credits">
+      <div class="credits__id">
+        <h1><img class="credits__logo" src="../assets/logo-full.png" alt="AYasmine Translation" width="738" height="144"></h1>
+        <p class="tagline" data-i18n="hero.tagline">Traduction – Sous-titrage – Adaptation</p>
+      </div>
+      <a class="down" href="#about" data-i18n-aria="hero.scroll" aria-label="Découvrir">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <section class="section about" id="about" data-cue>
+    <div class="wrap">
+      <p class="cue" aria-hidden="true"><span class="cue__n">2</span><span class="cue__tc">00:00:09,840 --&gt; 00:00:26,400</span></p>
+      <h2 class="title" data-i18n="about.title">À propos</h2>
+      <div class="about__grid">
+        <figure class="portrait rv"><span data-i18n="about.photo">Photo à venir</span></figure>
+        <div class="about__body">
+          <p class="about__text rv" style="--d:1" data-i18n="about.text"></p>
+          <div class="quals rv" style="--d:2">
+            <div>
+              <h3 class="label" data-i18n="about.qualifications">Diplômes</h3>
+              <ul>
+                <li data-i18n="about.master"></li>
+                <li data-i18n="about.bachelor"></li>
+              </ul>
+            </div>
+            <img src="../assets/univ-orleans.png" alt="Université d'Orléans" width="276" height="262" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="tools">
+        <h3 class="label rv" data-i18n="about.tools">Outils</h3>
+        <ul class="tools__row">
+          <li class="rv" style="--d:0"><img src="../assets/tool-trados.png" alt="RWS Trados" width="218" height="128" loading="lazy"></li>
+          <li class="rv" style="--d:1"><img src="../assets/tool-subtitle-workshop.png" alt="Subtitle Workshop" width="90" height="128" loading="lazy"></li>
+          <li class="rv" style="--d:2"><img src="../assets/tool-aegisub.png" alt="Aegisub" width="196" height="128" loading="lazy"></li>
+          <li class="rv" style="--d:3"><img src="../assets/tool-memoq.png" alt="memoQ" width="198" height="128" loading="lazy"></li>
+          <li class="rv" style="--d:4"><img src="../assets/tool-omegat.png" alt="OmegaT" width="110" height="128" loading="lazy"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section trusted" id="trusted" data-cue>
+    <div class="wrap">
+      <p class="cue" aria-hidden="true"><span class="cue__n">3</span><span class="cue__tc">00:00:26,400 --&gt; 00:00:41,280</span></p>
+      <h2 class="title" data-i18n="trusted.title">Ils m'ont fait confiance</h2>
+      <ul class="clients">
+        <li class="rv" style="--d:0"><img src="../assets/client-acolad.png" alt="acolad" width="342" height="130" loading="lazy"></li>
+        <li class="rv" style="--d:1"><img src="../assets/client-editions-discovery.png" alt="Editions Discovery" width="312" height="130" loading="lazy"></li>
+        <li class="rv" style="--d:2"><img src="../assets/client-199.png" alt="1.99" width="216" height="130" loading="lazy"></li>
+      </ul>
+      <figure class="testimonial rv">
+        <blockquote><p data-i18n="trusted.quote"></p></blockquote>
+        <p class="testimonial__note" data-i18n="trusted.quote.note"></p>
+        <figcaption>
+          <span class="testimonial__author" data-i18n="trusted.author">Steve Dawn</span>
+          <span class="testimonial__role" data-i18n="trusted.role"></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" data-cue>
+  <div class="wrap foot__in">
+    <p class="cue" aria-hidden="true"><span class="cue__n">4</span><span class="cue__tc">00:00:41,280 --&gt; 00:00:44,600</span></p>
+    <img class="foot__sig" src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107" loading="lazy">
+    <address class="foot__contact">
+      <a href="mailto:ayasminetranslation@gmail.com" data-info="email">ayasminetranslation@gmail.com</a>
+      <a href="tel:+33749450467" data-info="phone">(+33) 7 49 45 04 67</a>
+    </address>
+    <p class="foot__siret"><span data-i18n="footer.siret">SIRET</span><span data-info="siret">919 892 448 00029</span></p>
+    <ul class="foot__links">
+      <li><a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms">CGU</a></li>
+      <li><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="tl" aria-hidden="true">
+  <div class="tl__track"><div class="tl__fill"></div></div>
+  <p class="tl__read"><span class="tl__n">1</span><span class="tl__tc">00:00:00,000</span></p>
+</div>
+
+<script src="../shared/i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

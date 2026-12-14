@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AYasmine Translation</title>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (sessionStorage.getItem('ay05-wipe') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('wipe-in');
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-services">
+  <a class="skip" href="#main" data-i18n="g.skip"></a>
+
+  <div class="wrap gl gridlines" aria-hidden="true">
+    <span style="--i:0"></span>
+    <span style="--i:1"></span>
+    <span style="--i:2"></span>
+    <span style="--i:3"></span>
+    <span style="--i:4"></span>
+    <span style="--i:5"></span>
+    <span style="--i:6"></span>
+    <span style="--i:7"></span>
+    <span style="--i:8"></span>
+    <span style="--i:9"></span>
+    <span style="--i:10"></span>
+    <span style="--i:11"></span>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a class="nav__mono" href="index.html">
+        <img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44">
+      </a>
+      <nav class="nav__links" id="nav-links" data-i18n-aria="g.nav">
+        <a href="index.html"><span data-i18n="nav.home"></span></a>
+        <a href="services.html" aria-current="page"><span data-i18n="nav.services"></span></a>
+        <a href="contact.html"><span data-i18n="nav.contact"></span></a>
+      </nav>
+      <div class="nav__end">
+        <div class="lang" role="group" data-i18n-aria="g.lang">
+          <button type="button" data-set-lang="fr">FR</button><span class="lang__sep" aria-hidden="true">/</span><button type="button" data-set-lang="en">EN</button>
+        </div>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="nav__toggle-bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="nav__toggle-txt" data-i18n="g.menu"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1 class="t-title rv"><span data-i18n="services.title"></span><span class="ast" aria-hidden="true">*</span></h1>
+      </div>
+    </section>
+
+    <section class="svcs">
+      <div class="wrap">
+        <article class="svc rv" style="--d:0" aria-labelledby="svc-translation">
+          <div class="svc__top">
+            <h2 class="svc__name" id="svc-translation" data-i18n="services.translation"></h2>
+            <span class="svc__idx" aria-hidden="true">01</span>
+          </div>
+          <ul class="svc__pairs">
+            <li>EN (US) ⇄ FR</li>
+            <li>EN (UK) ⇄ FR</li>
+          </ul>
+          <p class="svc__price">
+            <span class="svc__amt" data-i18n="g.amt.translation"></span>
+            <span class="svc__unit" data-i18n="g.unit.translation"></span>
+          </p>
+          <a class="btn" href="contact.html?type=translation" aria-describedby="svc-translation">
+            <span data-i18n="services.cta"></span><span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+        </article>
+        <article class="svc rv" style="--d:1" aria-labelledby="svc-subtitling">
+          <div class="svc__top">
+            <h2 class="svc__name" id="svc-subtitling" data-i18n="services.subtitling"></h2>
+            <span class="svc__idx" aria-hidden="true">02</span>
+          </div>
+          <ul class="svc__pairs">
+            <li>EN (US) ⇄ FR</li>
+            <li>EN (UK) ⇄ FR</li>
+          </ul>
+          <p class="svc__price">
+            <span class="svc__amt" data-i18n="g.amt.subtitling"></span>
+            <span class="svc__unit" data-i18n="g.unit.subtitling"></span>
+          </p>
+          <a class="btn" href="contact.html?type=subtitling" aria-describedby="svc-subtitling">
+            <span data-i18n="services.cta"></span><span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+        </article>
+        <article class="svc rv" style="--d:2" aria-labelledby="svc-postediting">
+          <div class="svc__top">
+            <h2 class="svc__name" id="svc-postediting" data-i18n="services.postediting"></h2>
+            <span class="svc__idx" aria-hidden="true">03</span>
+          </div>
+          <ul class="svc__pairs">
+            <li>EN (US) / EN (UK) &amp; FR</li>
+          </ul>
+          <p class="svc__price">
+            <span class="svc__amt" data-i18n="g.amt.postediting"></span>
+            <span class="svc__unit" data-i18n="g.unit.postediting"></span>
+          </p>
+          <a class="btn" href="contact.html?type=postediting" aria-describedby="svc-postediting">
+            <span data-i18n="services.cta"></span><span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+        </article>
+        <p class="note rv"><span class="note__ast" aria-hidden="true">*</span><span data-i18n="services.note"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <a class="foot__mono" href="index.html">
+        <img src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107">
+      </a>
+      <div class="foot__contact">
+        <a href="mailto:ayasminetranslation@gmail.com">ayasminetranslation@gmail.com</a>
+        <a href="tel:+33749450467">(+33) 7 49 45 04 67</a>
+      </div>
+      <p class="foot__siret"><span class="foot__key" data-i18n="footer.siret"></span> <span class="tnum">919 892 448 00029</span></p>
+      <ul class="foot__links">
+        <li><a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms"></a></li>
+        <li><a href="mentions-legales.html" data-i18n="footer.legal"></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="wipe" aria-hidden="true">
+    <div class="wrap gl wipe__grid">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

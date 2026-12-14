@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentions légales · AYasmine Translation</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="legal" data-title="legal.title">
+  <a class="skip" href="#main" data-i18n="nav.skip">Aller au contenu</a>
+
+  <header class="nav">
+    <a class="nav__mono" href="index.html"><img src="../assets/monogram-small.png" alt="AYasmine Translation" width="46" height="44"></a>
+    <nav class="nav__links" id="menu" aria-label="Navigation principale" data-i18n-aria="nav.label">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue" data-i18n-aria="nav.lang">
+      <button type="button" data-set-lang="fr">FR</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en">EN</button>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <span data-i18n="nav.menu">Menu</span><span class="nav__bars" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <div class="page">
+    <main id="main" class="desk desk--legal">
+      <div class="arrive">
+        <article class="paper paper--white paper--legal" data-flip aria-labelledby="legal-title">
+          <h1 class="title" id="legal-title" data-i18n="legal.title">Mentions légales</h1>
+
+          <div class="legal">
+            <section>
+              <h2 class="label label--strong" data-i18n="legal.editor.h">Éditrice du site</h2>
+              <p data-i18n="legal.editor.p">AYasmine Translation, entreprise individuelle. [Nom complet à compléter]. SIRET : 919 892 448 00029. Contact : ayasminetranslation@gmail.com.</p>
+            </section>
+            <section>
+              <h2 class="label label--strong" data-i18n="legal.host.h">Hébergement</h2>
+              <p data-i18n="legal.host.p">[Nom de l'hébergeur, adresse et téléphone à compléter].</p>
+            </section>
+            <section>
+              <h2 class="label label--strong" data-i18n="legal.ip.h">Propriété intellectuelle</h2>
+              <p data-i18n="legal.ip.p">Les textes, le logo et les visuels de ce site sont la propriété d'AYasmine Translation, sauf les logos des clients et des logiciels, qui appartiennent à leurs détenteurs respectifs.</p>
+            </section>
+            <section>
+              <h2 class="label label--strong" data-i18n="legal.data.h">Données personnelles</h2>
+              <p data-i18n="legal.data.p">Les informations envoyées via le formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni revendues. Vous pouvez demander leur suppression à tout moment par e-mail.</p>
+            </section>
+          </div>
+
+          <a class="back" href="index.html"><span class="back__arrow" aria-hidden="true">←</span><span data-i18n="legal.back">Retour à l'accueil</span></a>
+        </article>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot__inner">
+        <img class="foot__sig" src="../assets/monogram-signature.png" alt="AYasmine Translation" width="128" height="107">
+        <address class="foot__contact">
+          <a href="mailto:ayasminetranslation@gmail.com">ayasminetranslation@gmail.com</a>
+          <a href="tel:+33749450467">(+33) 7 49 45 04 67</a>
+        </address>
+        <p class="foot__siret"><span data-i18n="footer.siret">SIRET</span> <span class="num">919 892 448 00029</span></p>
+        <ul class="foot__links">
+          <li><a href="../assets/cgu.pdf" target="_blank" rel="noopener" data-i18n="footer.terms">CGU</a></li>
+          <li><a href="mentions-legales.html" aria-current="page" data-i18n="footer.legal">Mentions légales</a></li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

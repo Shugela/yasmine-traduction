@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AYasmine Translation — 5 maquettes</title>
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  @font-face { font-family: 'Glacial Indifference'; src: url('assets/fonts/GlacialIndifference-Regular.woff') format('woff'); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ay-bg); color: var(--ay-ink); font-family: var(--ay-serif); }
+  header { padding: clamp(32px, 6vw, 80px) clamp(20px, 6vw, 96px) 24px; display: grid; gap: 20px; }
+  header img { width: min(520px, 100%); height: auto; }
+  header p { font-family: var(--ay-sans); letter-spacing: .3em; text-transform: uppercase; font-size: 13px; margin: 0; color: var(--ay-muted); }
+  ol { list-style: none; margin: 0; padding: 0 clamp(20px, 6vw, 96px) 80px; }
+  li { border-bottom: 1px solid rgba(0,53,122,.25); }
+  li:first-child { border-top: 1px solid rgba(0,53,122,.25); }
+  a { display: grid; grid-template-columns: 64px minmax(0,1fr) auto; gap: 0 24px; align-items: baseline; padding: 28px 0; color: inherit; text-decoration: none; }
+  a .n { font-family: var(--ay-sans); color: var(--ay-muted); letter-spacing: .2em; }
+  a h2 { margin: 0; font-weight: 400; font-size: clamp(26px, 4vw, 48px); letter-spacing: .14em; text-transform: uppercase; color: var(--ay-navy); text-wrap: balance; transition: transform var(--ay-normal) var(--ay-ease); }
+  a h2::first-letter { color: var(--ay-ink); }
+  a .d { grid-column: 2; font-size: 16px; line-height: 1.5; max-width: 60ch; text-wrap: pretty; margin-top: 6px; }
+  a .go { font-family: var(--ay-sans); letter-spacing: .2em; color: var(--ay-button); text-transform: uppercase; font-size: 13px; transition: transform var(--ay-normal) var(--ay-ease); }
+  a:hover h2, a:focus-visible h2 { transform: translateX(12px); }
+  a:hover .go, a:focus-visible .go { transform: translateX(6px); }
+  a:focus-visible { outline: 2px solid var(--ay-navy); outline-offset: 4px; }
+  @media (max-width: 640px) { a { grid-template-columns: 40px minmax(0,1fr); } a .go { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/logo-full.png" alt="AYasmine Translation">
+  <p>5 directions — maquettes à comparer</p>
+</header>
+<ol>
+  <li><a href="01-revue/index.html"><span class="n">01</span><h2>Revue littéraire</h2><span class="go">Voir →</span><span class="d">Mise en page de magazine d'édition : colonnes, filets fins, lettrine, notes de bas de page inspirées de l'astérisque des Services.</span></a></li>
+  <li><a href="02-sous-titres/index.html"><span class="n">02</span><h2>Sous-titrage</h2><span class="go">Voir →</span><span class="d">La grammaire d'un fichier de sous-titres : codes temporels, format cinémascope, barre de lecture qui suit le défilement.</span></a></li>
+  <li><a href="03-feuillets/index.html"><span class="n">03</span><h2>Feuillets</h2><span class="go">Voir →</span><span class="d">Chaque section est une feuille qui glisse sur la précédente ; la bascule FR/EN retourne la feuille, recto-verso.</span></a></li>
+  <li><a href="04-lexique/index.html"><span class="n">04</span><h2>Lexique</h2><span class="go">Voir →</span><span class="d">Un dictionnaire bilingue : entrées, phonétique, onglets alphabétiques, mots-clés qui montrent leur traduction au survol.</span></a></li>
+  <li><a href="05-grille/index.html"><span class="n">05</span><h2>Grille</h2><span class="go">Voir →</span><span class="d">Style suisse : grille visible, grands titres, numéros de section fixes, textes qui se « décodent » d'une langue à l'autre.</span></a></li>
+</ol>
+</body>
+</html>
