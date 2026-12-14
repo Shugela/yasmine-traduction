@@ -1,8 +1,4 @@
 ---
-import Base from '../layouts/Base.astro';
-import { getPage } from '../lib/content';
-const home = await getPage('home', 'fr');
+import HomeView from '../views/HomeView.astro';
 ---
-<Base lang="fr" route="home" title={home.meta.title} description={home.meta.description}>
-  <h1 class="sr">{home.h1}</h1>
-</Base>
+<HomeView lang="fr" />

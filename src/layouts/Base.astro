@@ -74,5 +74,13 @@ const ogImage = new URL('/og-image.png', site).href;
       <slot />
     </main>
     <Colophon lang={lang} />
+    <script>
+      import { onPage } from '../scripts/lifecycle';
+      import { init as reveal } from '../scripts/reveal';
+      import { init as spy } from '../scripts/spy';
+      import { init as glossPop } from '../scripts/gloss-pop';
+      import { init as menu } from '../scripts/menu';
+      [reveal, spy, glossPop, menu].forEach(onPage);
+    </script>
   </body>
 </html>

@@ -1,0 +1,119 @@
+---
+import { Image } from 'astro:assets';
+import books from '../assets/books.jpg';
+import client199 from '../assets/client-199.png';
+import clientAcolad from '../assets/client-acolad.png';
+import clientDiscovery from '../assets/client-editions-discovery.png';
+import logoEn from '../assets/logo-full.png';
+import logoFr from '../assets/logo-full-fr.png';
+import toolAegisub from '../assets/tool-aegisub.png';
+import toolMemoq from '../assets/tool-memoq.png';
+import toolOmegat from '../assets/tool-omegat.png';
+import toolSw from '../assets/tool-subtitle-workshop.png';
+import toolTrados from '../assets/tool-trados.png';
+import univ from '../assets/univ-orleans.png';
+import Headword from '../components/Headword.astro';
+import Base from '../layouts/Base.astro';
+import { getBusiness, getPage } from '../lib/content';
+import { glossify } from '../lib/gloss';
+import { localizePath, otherLang, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const home = await getPage('home', lang);
+const site = await getPage('site', lang);
+const services = await getPage('services', lang);
+const contact = await getPage('contact', lang);
+const business = await getBusiness();
+const other = otherLang(lang);
+const logo = lang === 'fr' ? logoFr : logoEn;
+const tools = [
+  { src: toolTrados, alt: 'RWS Trados' },
+  { src: toolSw, alt: 'Subtitle Workshop' },
+  { src: toolAegisub, alt: 'Aegisub' },
+  { src: toolMemoq, alt: 'memoQ' },
+  { src: toolOmegat, alt: 'OmegaT' },
+];
+const clients = [
+  { src: clientAcolad, alt: 'acolad' },
+  { src: clientDiscovery, alt: 'Editions Discovery' },
+  { src: client199, alt: '1.99' },
+];
+---
+<Base lang={lang} route="home" title={home.meta.title} description={home.meta.description}>
+  <h1 class="sr">{home.h1}</h1>
+  <section class="tp" id="top" aria-label={business.name}>
+    <div class="tp__text">
+      <div class="tp__frame">
+        <p class="tp__logo"><Image src={logo} alt={home.logoAlt} widths={[560, 738]} sizes="(max-width: 600px) 100vw, 560px" loading="eager" fetchpriority="high" /></p>
+        <span class="tp__orn" aria-hidden="true"></span>
+        <p class="tp__tagline">{home.hero.tagline}</p>
+        <p class="tp__pairs">EN <span aria-hidden="true">⇄</span> FR</p>
+      </div>
+      <a class="tp__arrow" href="#about">
+        <span class="tp__circle" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M12 4.5v14M6 12.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+        <span class="tp__scroll">{home.hero.scroll}</span>
+      </a>
+    </div>
+    <figure class="tp__plate"><Image src={books} alt="" widths={[518, 1036]} sizes="(max-width: 900px) 100vw, 40vw" loading="eager" /></figure>
+  </section>
+
+  <section class="entry wrap" id="about" aria-labelledby="about-h">
+    <Headword tag="h2" id="about-h" word={home.about.title} gram={home.about.gram} phon={home.about.phon} eq={home.about.eq} otherLabel={site.ui.other} />
+    <div class="about">
+      <figure class="about__fig" data-reveal>
+        <div class={business.photo ? 'about__photo about__photo--set' : 'about__photo'}>
+          {business.photo ? <img src={business.photo} alt="Yasmine" width="500" height="700" loading="lazy" /> : <span>{home.about.photo}</span>}
+        </div>
+        <figcaption>{home.about.fig}</figcaption>
+      </figure>
+      <ol class="senses">
+        <li data-reveal>
+          <p class="def" set:html={glossify(home.about.text, home.gloss, other, 'gl-a')} />
+          <p class="hint">{home.about.hint}</p>
+        </li>
+        <li data-reveal>
+          <h3 class="sense__label">{home.about.qualifications}</h3>
+          <div class="quals">
+            <ul class="quals__list">
+              <li>{home.about.master}</li>
+              <li>{home.about.bachelor}</li>
+            </ul>
+            <Image class="quals__univ" src={univ} alt="Université d’Orléans" width={276} height={262} />
+          </div>
+        </li>
+        <li data-reveal>
+          <h3 class="sense__label">{home.about.tools}</h3>
+          <ul class="tools">
+            {tools.map((t) => <li><Image src={t.src} alt={t.alt} height={128} /></li>)}
+          </ul>
+        </li>
+      </ol>
+    </div>
+    <a class="xref" href={localizePath('services', lang)}><span class="xref__arrow" aria-hidden="true">→</span> <span class="xref__see">{site.ui.see}</span> <span class="xref__word">{services.title}</span></a>
+  </section>
+
+  <section class="entry wrap" id="trusted" aria-labelledby="trusted-h">
+    <Headword tag="h2" id="trusted-h" word={home.trusted.title} gram={home.trusted.gram} phon={home.trusted.phon} eq={home.trusted.eq} otherLabel={site.ui.other} />
+    <ol class="senses senses--wide">
+      <li data-reveal>
+        <h3 class="sense__label">{home.trusted.clients}</h3>
+        <ul class="clients">
+          {clients.map((c) => <li><Image src={c.src} alt={c.alt} height={130} /></li>)}
+        </ul>
+      </li>
+      <li data-reveal>
+        <h3 class="sense__label">{home.trusted.testimonial}</h3>
+        <blockquote class="cit">
+          <span class="cit__ex">{site.ui.ex}</span>
+          <p class="cit__q" set:html={glossify(home.trusted.quote, home.gloss, other, 'gl-q')} />
+          {home.trusted.note && <p class="cit__note">{home.trusted.note}</p>}
+          <footer class="cit__by"><cite>{home.trusted.author}</cite><span class="cit__role">{home.trusted.role}</span></footer>
+        </blockquote>
+      </li>
+    </ol>
+    <a class="xref" href={localizePath('contact', lang)}><span class="xref__arrow" aria-hidden="true">→</span> <span class="xref__see">{site.ui.see}</span> <span class="xref__word">{contact.title}</span></a>
+  </section>
+</Base>
