@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPage } from '../lib/content';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = (await getPage('contact', lang)).thanks;
+---
+<Base lang={lang} route="thanks" title={t.meta.title} description={t.meta.description} noindex>
+  <section class="entry entry--page wrap" aria-labelledby="thanks-h">
+    <header class="entry__head" data-reveal="print">
+      <h1 class="entry__title" id="thanks-h"><span class="hw">{t.title}</span></h1>
+    </header>
+    <p class="def thanks__text" data-reveal>{t.text}</p>
+    <a class="xref" href={localizePath('home', lang)}><span class="xref__arrow xref__arrow--back" aria-hidden="true">←</span> <span class="xref__see">{t.back}</span></a>
+  </section>
+</Base>

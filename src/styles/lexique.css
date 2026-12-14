@@ -697,3 +697,6 @@ html[lang="fr"] .thumbs li[data-on~="fr"][data-current] > .tab {
 /* Photo réelle (quand Yasmine l'ajoute via l'admin) */
 .about__photo--set { padding: 0; overflow: hidden; }
 .about__photo--set img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Page de remerciement après envoi du formulaire */
+.thanks__text { margin-top: clamp(28px, 4vw, 48px); max-width: 40ch; }

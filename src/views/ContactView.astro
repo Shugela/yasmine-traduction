@@ -1,0 +1,58 @@
+---
+import Headword from '../components/Headword.astro';
+import Base from '../layouts/Base.astro';
+import { getPage } from '../lib/content';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const c = await getPage('contact', lang);
+const site = await getPage('site', lang);
+const services = await getPage('services', lang);
+const types = ['translation', 'subtitling', 'postediting', 'other'] as const;
+---
+<Base lang={lang} route="contact" title={c.meta.title} description={c.meta.description}>
+  <section class="entry entry--page wrap" aria-labelledby="contact-h">
+    <Headword tag="h1" id="contact-h" word={c.title} gram={c.gram} phon={c.phon} eq={c.eq} otherLabel={site.ui.other} />
+    <div class="contact">
+      <ol class="senses">
+        <li data-reveal>
+          <p class="def">{c.subtitle}</p>
+        </li>
+        <li data-reveal>
+          <form class="form" name="contact" method="POST" action={localizePath('thanks', lang)} data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact" />
+            <input type="hidden" name="subject" value={`[Site] ${c.title}`} />
+            <p class="sr" aria-hidden="true"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <div class="field">
+              <label for="f-name">{c.fields.name}</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="f-email">{c.fields.email}</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field field--wide">
+              <label for="f-type">{c.fields.type}</label>
+              <select id="f-type" name="type" required>
+                <option value="">{c.choose}</option>
+                {types.map((t) => <option value={t}>{c.types[t]}</option>)}
+              </select>
+            </div>
+            <div class="field field--wide">
+              <label for="f-msg">{c.fields.message}</label>
+              <textarea id="f-msg" name="message" rows="6" required></textarea>
+            </div>
+            <div class="form__actions">
+              <button class="btn" type="submit"><span>{c.send}</span> <span class="btn__arrow" aria-hidden="true">→</span></button>
+            </div>
+          </form>
+          <div class="sent" role="status" aria-live="polite" data-sent={c.sent}></div>
+        </li>
+      </ol>
+    </div>
+    <a class="xref" href={localizePath('services', lang)}><span class="xref__arrow" aria-hidden="true">→</span> <span class="xref__see">{site.ui.see}</span> <span class="xref__word">{services.title}</span></a>
+  </section>
+</Base>

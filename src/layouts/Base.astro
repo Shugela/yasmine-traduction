@@ -80,7 +80,8 @@ const ogImage = new URL('/og-image.png', site).href;
       import { init as spy } from '../scripts/spy';
       import { init as glossPop } from '../scripts/gloss-pop';
       import { init as menu } from '../scripts/menu';
-      [reveal, spy, glossPop, menu].forEach(onPage);
+      import { init as contact } from '../scripts/contact';
+      [reveal, spy, glossPop, menu, contact].forEach(onPage);
     </script>
   </body>
 </html>
