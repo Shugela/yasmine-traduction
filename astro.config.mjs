@@ -1,10 +1,11 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { siteUrl } from './site-url.mjs';
 
-// Le domaine vit ici et nulle part ailleurs (variable SITE_URL sur Netlify).
+// Le domaine vit ici et nulle part ailleurs (variable SITE_URL sur Netlify, voir site-url.mjs).
 export default defineConfig({
-  site: process.env.SITE_URL ?? 'https://ayasmine-translation.netlify.app',
+  site: siteUrl(process.env),
   trailingSlash: 'always',
   build: { format: 'directory' },
   integrations: [

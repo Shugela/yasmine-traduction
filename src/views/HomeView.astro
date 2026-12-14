@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import books from '../assets/books.jpg';
 import client199 from '../assets/client-199.png';
 import clientAcolad from '../assets/client-acolad.png';
@@ -16,6 +17,7 @@ import Headword from '../components/Headword.astro';
 import Base from '../layouts/Base.astro';
 import { getBusiness, getPage } from '../lib/content';
 import { glossify } from '../lib/gloss';
+import { findPhoto } from '../lib/photo';
 import { localizePath, otherLang, type Lang } from '../lib/i18n';
 
 interface Props {
@@ -29,6 +31,7 @@ const contact = await getPage('contact', lang);
 const business = await getBusiness();
 const other = otherLang(lang);
 const logo = lang === 'fr' ? logoFr : logoEn;
+const photo = findPhoto(business.photo, import.meta.glob<{ default: ImageMetadata }>('/src/assets/uploads/*.{jpg,jpeg,png,webp,avif}', { eager: true }));
 const tools = [
   { src: toolTrados, alt: 'RWS Trados' },
   { src: toolSw, alt: 'Subtitle Workshop' },
@@ -64,8 +67,8 @@ const clients = [
     <Headword tag="h2" id="about-h" word={home.about.title} gram={home.about.gram} phon={home.about.phon} eq={home.about.eq} otherLabel={site.ui.other} />
     <div class="about">
       <figure class="about__fig" data-reveal>
-        <div class={business.photo ? 'about__photo about__photo--set' : 'about__photo'}>
-          {business.photo ? <img src={business.photo} alt="Yasmine" width="500" height="700" loading="lazy" /> : <span>{home.about.photo}</span>}
+        <div class={photo ? 'about__photo about__photo--set' : 'about__photo'}>
+          {photo ? <Image src={photo} alt="Yasmine" widths={[300, 600]} sizes="(max-width: 899px) 300px, 25vw" /> : <span>{home.about.photo}</span>}
         </div>
         <figcaption>{home.about.fig}</figcaption>
       </figure>

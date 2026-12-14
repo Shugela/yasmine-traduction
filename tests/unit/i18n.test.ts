@@ -25,4 +25,8 @@ describe('formatRate', () => {
     expect(n(formatRate(12.5, 'word', 'fr', { word: 'mot', minute: 'minute' }))).toBe('12,50 € / mot');
     expect(n(formatRate(1, 'word', 'en', { word: 'word', minute: 'minute' }))).toBe('€1.00 / word');
   });
+  it('keeps a third decimal instead of rounding the price', () => {
+    expect(n(formatRate(0.075, 'word', 'fr', { word: 'mot', minute: 'minute' }))).toBe('0,075 € / mot');
+    expect(n(formatRate(0.085, 'word', 'en', { word: 'word', minute: 'minute' }))).toBe('€0.085 / word');
+  });
 });

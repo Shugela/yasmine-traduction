@@ -658,7 +658,9 @@ collections:
       label: Photo portrait
       widget: image
       required: false
-      hint: Format portrait (5×7). Vide = emplacement « Photo à venir »
+      media_folder: /src/assets/uploads
+      public_folder: /src/assets/uploads
+      hint: Format portrait (5×7). Le site la compresse automatiquement. Vide = emplacement « Photo à venir »
     - name: rates
       label: Tarifs
       widget: object
@@ -671,8 +673,9 @@ collections:
           label: Prix en euros
           widget: number
           value_type: float
-          min: 0
-          step: 0.01
+          min: 0.001
+          step: 0.001
+          hint: Jusqu’à 3 décimales, ex. 0.075
         - name: unit
           label: Unité
           widget: select
@@ -689,8 +692,9 @@ collections:
           label: Prix en euros
           widget: number
           value_type: float
-          min: 0
-          step: 0.01
+          min: 0.001
+          step: 0.001
+          hint: Jusqu’à 3 décimales, ex. 0.075
         - name: unit
           label: Unité
           widget: select
@@ -707,8 +711,9 @@ collections:
           label: Prix en euros
           widget: number
           value_type: float
-          min: 0
-          step: 0.01
+          min: 0.001
+          step: 0.001
+          hint: Jusqu’à 3 décimales, ex. 0.075
         - name: unit
           label: Unité
           widget: select

@@ -24,6 +24,7 @@ export function formatRate(amount: number, unit: Unit, lang: Lang, unitLabels: R
     style: 'currency',
     currency: 'EUR',
     minimumFractionDigits: 2,
+    maximumFractionDigits: 3, // 0,075 € reste 0,075 € (pas d'arrondi)
   }).format(amount);
   return `${price} / ${unitLabels[unit]}`;
 }
