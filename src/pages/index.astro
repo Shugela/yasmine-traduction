@@ -1,3 +1,6 @@
 ---
+import { getBusiness, getPage } from '../lib/content';
+const home = await getPage('home', 'fr');
+const business = await getBusiness();
 ---
-<p>ok</p>
+<p>{home.hero.tagline} — {business.email}</p>

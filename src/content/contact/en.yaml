@@ -1,0 +1,29 @@
+meta:
+  title: "Contact me — AYasmine Translation"
+  description: "Request a quote for English-French translation, subtitling or post-editing. Quick reply by email."
+title: "Contact me"
+gram: "v.t."
+phon: "/ˈkɒn.tækt miː/"
+eq: "me contacter"
+subtitle: "Tell me about what I can do for you, I’ll get back to you as soon as possible!"
+fields:
+  name: "Name"
+  email: "Email"
+  type: "Request type"
+  message: "How can I help you?"
+choose: "Choose…"
+types:
+  translation: "Translation quote"
+  subtitling: "Subtitling quote"
+  postediting: "Post-editing quote"
+  other: "Collaboration / other"
+send: "Send"
+sent: "Message sent. I’ll get back to you very soon."
+error: "Sending failed. Please try again, or email me directly."
+thanks:
+  meta:
+    title: "Message sent — AYasmine Translation"
+    description: "Your message has been sent to AYasmine Translation."
+  title: "Thank you!"
+  text: "Message sent. I’ll get back to you very soon."
+  back: "Back to home"

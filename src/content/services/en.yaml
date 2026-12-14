@@ -1,0 +1,18 @@
+meta:
+  title: "Services and rates — AYasmine Translation"
+  description: "Translation, subtitling and post-editing between English (US, UK) and French: language pairs and per-word or per-minute rates."
+title: "Services"
+gram: "n. pl."
+phon: "/ˈsɜː.vɪ.sɪz/"
+eq: "services, n.m. pl."
+pairs: "Language pairs"
+rate: "Rate"
+cta: "Get a quote"
+note: "Rates are subject to change according to project specificities"
+units:
+  word: "word"
+  minute: "minute"
+items:
+  translation: { name: "Translation", gram: "n.", phon: "/trænzˈleɪ.ʃən/", eq: "traduction, n.f." }
+  subtitling: { name: "Subtitling", gram: "n.", phon: "/ˈsʌbˌtaɪ.təl.ɪŋ/", eq: "sous-titrage, n.m." }
+  postediting: { name: "Post-editing", gram: "n.", phon: "/ˌpəʊstˈed.ɪ.tɪŋ/", eq: "post-édition, n.f." }

@@ -1,0 +1,18 @@
+meta:
+  title: "Services et tarifs — AYasmine Translation"
+  description: "Traduction, sous-titrage et post-édition entre l'anglais (US, UK) et le français : paires de langues et tarifs au mot ou à la minute."
+title: "Services"
+gram: "n.m. pl."
+phon: "/sɛʁ.vis/"
+eq: "services"
+pairs: "Paires de langues"
+rate: "Tarif"
+cta: "Demander un devis"
+note: "Tarifs susceptibles d’évoluer selon les spécificités du projet"
+units:
+  word: "mot"
+  minute: "minute"
+items:
+  translation: { name: "Traduction", gram: "n.f.", phon: "/tʁa.dyk.sjɔ̃/", eq: "translation, n." }
+  subtitling: { name: "Sous-titrage", gram: "n.m.", phon: "/su.ti.tʁaʒ/", eq: "subtitling, n." }
+  postediting: { name: "Post-édition", gram: "n.f.", phon: "/pɔst.e.di.sjɔ̃/", eq: "post-editing, n." }

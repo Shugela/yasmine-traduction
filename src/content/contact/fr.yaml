@@ -1,0 +1,29 @@
+meta:
+  title: "Me contacter — AYasmine Translation"
+  description: "Demandez un devis de traduction, de sous-titrage ou de post-édition anglais-français. Réponse rapide par e-mail."
+title: "Me contacter"
+gram: "v.t."
+phon: "/mə kɔ̃.tak.te/"
+eq: "contact me"
+subtitle: "Dites-moi ce que je peux faire pour vous, je vous réponds au plus vite !"
+fields:
+  name: "Nom"
+  email: "E-mail"
+  type: "Type de demande"
+  message: "Comment puis-je vous aider ?"
+choose: "Choisir…"
+types:
+  translation: "Devis traduction"
+  subtitling: "Devis sous-titrage"
+  postediting: "Devis post-édition"
+  other: "Collaboration / autre"
+send: "Envoyer"
+sent: "Message envoyé. Je reviens vers vous très vite."
+error: "L'envoi n'a pas abouti. Réessayez, ou écrivez-moi directement par e-mail."
+thanks:
+  meta:
+    title: "Message envoyé — AYasmine Translation"
+    description: "Votre message a bien été envoyé à AYasmine Translation."
+  title: "Merci !"
+  text: "Message envoyé. Je reviens vers vous très vite."
+  back: "Retour à l'accueil"

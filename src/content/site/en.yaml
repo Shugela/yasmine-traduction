@@ -1,0 +1,24 @@
+nav:
+  home: "Home"
+  services: "Services"
+  contact: "Contact me"
+ui:
+  skip: "Skip to content"
+  navLabel: "Main navigation"
+  langLabel: "Language"
+  menu: "Menu"
+  thumbsLabel: "Thumb index"
+  other: "Fr."
+  see: "see also"
+  ex: "ex."
+footer:
+  siret: "SIRET"
+  terms: "Terms and conditions"
+  legal: "Legal mentions"
+invite:
+  text: "Version française"
+  close: "Close"
+notFound:
+  title: "Page not found"
+  text: "This page does not exist or has moved."
+  back: "Back to home"

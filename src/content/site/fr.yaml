@@ -1,0 +1,24 @@
+nav:
+  home: "Accueil"
+  services: "Services"
+  contact: "Contact"
+ui:
+  skip: "Aller au contenu"
+  navLabel: "Navigation principale"
+  langLabel: "Langue"
+  menu: "Menu"
+  thumbsLabel: "Index alphabétique"
+  other: "angl."
+  see: "voir aussi"
+  ex: "ex."
+footer:
+  siret: "SIRET"
+  terms: "CGU"
+  legal: "Mentions légales"
+invite:
+  text: "English version"
+  close: "Fermer"
+notFound:
+  title: "Page introuvable"
+  text: "Cette page n'existe pas ou a été déplacée."
+  back: "Retour à l'accueil"
