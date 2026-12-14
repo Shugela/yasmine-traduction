@@ -1,0 +1,37 @@
+---
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  key: 'translation' | 'subtitling' | 'postediting';
+  index: number;
+  lang: Lang;
+  name: string;
+  gram: string;
+  phon: string;
+  eq: string;
+  pairs: string[];
+  rate: string;
+  labels: { other: string; pairs: string; rate: string; ex: string; cta: string };
+}
+const { key, index, lang, name, gram, phon, eq, pairs, rate, labels } = Astro.props;
+const href = `${localizePath('contact', lang)}?type=${key}`;
+---
+<article class="svc" id={key} aria-labelledby={`${key}-h`} data-reveal style={`--i:${index}`}>
+  <header class="svc__head">
+    <h2 class="svc__title" id={`${key}-h`}><span class="hw hw--sm">{name}</span></h2>
+    <span class="gram">{gram}</span>
+  </header>
+  <p class="phon">{phon}</p>
+  <p class="svc__eq"><span class="eq__tag">{labels.other}</span> <span class="eq__w">{eq}</span></p>
+  <ol class="senses senses--svc">
+    <li>
+      <h3 class="sense__label">{labels.pairs}</h3>
+      <ul class="pairs">{pairs.map((p) => <li>{p}</li>)}</ul>
+    </li>
+    <li>
+      <h3 class="sense__label">{labels.rate}</h3>
+      <p class="ex"><span class="ex__tag">{labels.ex}</span> <span class="price">{rate}</span></p>
+    </li>
+  </ol>
+  <a class="btn" href={href}><span>{labels.cta}</span> <span class="btn__arrow" aria-hidden="true">→</span></a>
+</article>

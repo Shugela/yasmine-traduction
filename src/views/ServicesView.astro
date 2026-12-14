@@ -1,0 +1,38 @@
+---
+import Headword from '../components/Headword.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import Base from '../layouts/Base.astro';
+import { getBusiness, getPage } from '../lib/content';
+import { formatRate, localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = await getPage('services', lang);
+const site = await getPage('site', lang);
+const contact = await getPage('contact', lang);
+const b = await getBusiness();
+const keys = ['translation', 'subtitling', 'postediting'] as const;
+const labels = { other: site.ui.other, pairs: s.pairs, rate: s.rate, ex: site.ui.ex, cta: s.cta };
+---
+<Base lang={lang} route="services" title={s.meta.title} description={s.meta.description}>
+  <section class="entry entry--page wrap" aria-labelledby="services-h">
+    <Headword tag="h1" id="services-h" word={s.title} gram={s.gram} phon={s.phon} eq={s.eq} otherLabel={site.ui.other} ast />
+    <div class="svc-grid">
+      {keys.map((key, index) => (
+        <ServiceCard
+          key={key}
+          index={index}
+          lang={lang}
+          {...s.items[key]}
+          pairs={b.pairs[key]}
+          rate={formatRate(b.rates[key].amount, b.rates[key].unit, lang, s.units)}
+          labels={labels}
+        />
+      ))}
+    </div>
+    <p class="svc-note" data-reveal><span class="svc-note__ast" aria-hidden="true">*</span> <span>{s.note}</span></p>
+    <a class="xref" href={localizePath('contact', lang)}><span class="xref__arrow" aria-hidden="true">→</span> <span class="xref__see">{site.ui.see}</span> <span class="xref__word">{contact.title}</span></a>
+  </section>
+</Base>
