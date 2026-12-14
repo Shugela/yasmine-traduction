@@ -700,3 +700,30 @@ html[lang="fr"] .thumbs li[data-on~="fr"][data-current] > .tab {
 
 /* Page de remerciement après envoi du formulaire */
 .thanks__text { margin-top: clamp(28px, 4vw, 48px); max-width: 40ch; }
+
+/* ============ Invite « English version » (navigateur en anglais sur une page FR) ============ */
+.lang-invite {
+  position: fixed; z-index: 40;
+  top: calc(var(--mast-h) + 14px); right: calc(var(--ix) + 16px);
+  display: flex; align-items: center; gap: 4px;
+  padding: 4px 4px 4px 16px;
+  background: var(--ay-white); border: 1px solid var(--ay-button);
+  font-family: var(--ay-sans); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
+  animation: invite-in var(--ay-slow) var(--ay-ease) 600ms both;
+}
+.lang-invite[hidden] { display: none; }
+.lang-invite__link { color: var(--ay-button); text-decoration: none; padding-block: 10px; }
+.lang-invite__link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.lang-invite__close {
+  min-width: 40px; min-height: 40px;
+  background: none; border: 0; cursor: pointer;
+  font-size: 1.2rem; line-height: 1; color: var(--ay-muted);
+}
+.lang-invite__close:hover { color: var(--ay-ink); }
+@keyframes invite-in { from { opacity: 0; transform: translateY(-8px); } }
+@media (max-width: 759px) {
+  .lang-invite { right: 12px; left: 12px; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lang-invite { animation: none; }
+}

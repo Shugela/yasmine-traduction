@@ -1,0 +1,15 @@
+---
+import { getPage } from '../lib/content';
+import { localizePath, type RouteKey } from '../lib/i18n';
+
+interface Props {
+  route: RouteKey;
+}
+const { route } = Astro.props;
+const fr = await getPage('site', 'fr');
+const en = await getPage('site', 'en');
+---
+<aside class="lang-invite" lang="en" hidden>
+  <a class="lang-invite__link" href={localizePath(route, 'en')} hreflang="en" data-lang-switch="en">{fr.invite.text} <span aria-hidden="true">→</span></a>
+  <button class="lang-invite__close" type="button" aria-label={en.invite.close}><span aria-hidden="true">×</span></button>
+</aside>

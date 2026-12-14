@@ -1,6 +1,7 @@
 ---
 import { ClientRouter } from 'astro:transitions';
 import Colophon from '../components/Colophon.astro';
+import LangInvite from '../components/LangInvite.astro';
 import Masthead from '../components/Masthead.astro';
 import Thumbs from '../components/Thumbs.astro';
 import { getBusiness, getPage } from '../lib/content';
@@ -30,6 +31,12 @@ const ld = jsonLd(
 const canonical = new URL(Astro.url.pathname, site).href;
 const alt = alternates(route, site);
 const ogImage = new URL('/og-image.png', site).href;
+// Transition de page : l'ancienne page s'efface vers le haut, la nouvelle se déroule comme une page imprimée.
+const page = {
+  old: { name: 'vt-out', duration: '350ms', easing: 'cubic-bezier(0.4, 0, 0.2, 1)', fillMode: 'both' },
+  new: { name: 'vt-in', duration: '600ms', easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fillMode: 'both' },
+};
+const pageAnim = { forwards: page, backwards: page };
 ---
 <!doctype html>
 <html lang={lang}>
@@ -73,7 +80,8 @@ const ogImage = new URL('/og-image.png', site).href;
     <a class="skip" href="#main">{ui.skip}</a>
     <Masthead lang={lang} route={route} transition:name="mast" transition:animate="none" />
     <Thumbs lang={lang} route={route} transition:name="thumbs" transition:animate="none" />
-    <main id="main">
+    {lang === 'fr' && !noindex && <LangInvite route={route} />}
+    <main id="main" transition:name="page" transition:animate={pageAnim}>
       <slot />
     </main>
     <Colophon lang={lang} />
@@ -84,7 +92,9 @@ const ogImage = new URL('/og-image.png', site).href;
       import { init as glossPop } from '../scripts/gloss-pop';
       import { init as menu } from '../scripts/menu';
       import { init as contact } from '../scripts/contact';
-      [reveal, spy, glossPop, menu, contact].forEach(onPage);
+      import { init as langSwitch } from '../scripts/lang-switch';
+      import { init as langInvite } from '../scripts/lang-invite';
+      [reveal, spy, glossPop, menu, contact, langSwitch, langInvite].forEach(onPage);
     </script>
   </body>
 </html>
