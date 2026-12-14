@@ -32,7 +32,6 @@ Le dossier `maquettes/` contient les maquettes d'origine (référence) ; il ne f
 7. **Connexion à l'admin (GitHub)** :
    1. Sur GitHub (compte qui possède le dépôt) : *Settings → Developer settings → OAuth Apps → New OAuth App*. Homepage URL : l'adresse du site. Authorization callback URL : `https://api.netlify.com/auth/done`. Noter le *Client ID* et générer un *Client secret*.
    2. Sur Netlify : *Project configuration → Security → OAuth → Install provider → GitHub* (pas « Identity »), coller l'ID et le secret.
-   3. Dans `public/admin/config.yml`, remplacer `OWNER/REPO` par le dépôt (ex. `ayasmine/site`), puis pousser.
 8. **Mentions légales** : compléter les crochets (voir `CONTENUS-A-FOURNIR.md`).
 
 ## 3. Yasmine : modifier le site toute seule
