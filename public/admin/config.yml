@@ -1,0 +1,735 @@
+# Interface d'édition de Yasmine (Sveltia CMS) : https://<domaine>/admin/
+# Connexion GitHub via l'OAuth intégré de Netlify (voir README.md).
+# OWNER/REPO : à remplacer par le dépôt GitHub au moment de la mise en ligne.
+backend:
+  name: github
+  repo: OWNER/REPO
+  branch: main
+locale: fr
+media_folder: public/uploads
+public_folder: /uploads
+i18n:
+  structure: multiple_files
+  locales:
+  - fr
+  - en
+  default_locale: fr
+collections:
+- name: pages
+  label: Textes du site
+  i18n: true
+  files:
+  - name: home
+    label: Accueil
+    file: src/content/home/{{locale}}.yaml
+    i18n: true
+    fields:
+    - name: meta
+      label: Référencement Google
+      widget: object
+      fields:
+      - name: title
+        label: Titre de la page (onglet et Google)
+        widget: string
+        i18n: true
+      - name: description
+        label: Description (Google, ~150 caractères)
+        widget: text
+        i18n: true
+      collapsed: true
+      i18n: true
+    - name: h1
+      label: Titre principal (invisible, lu par Google)
+      widget: string
+      i18n: true
+    - name: logoAlt
+      label: Texte alternatif du logo
+      widget: string
+      i18n: true
+    - name: hero
+      label: Bandeau d’accueil
+      widget: object
+      fields:
+      - name: tagline
+        label: Accroche
+        widget: string
+        i18n: true
+      - name: scroll
+        label: Bouton « découvrir »
+        widget: string
+        i18n: true
+      i18n: true
+    - name: about
+      label: À propos
+      widget: object
+      fields:
+      - name: title
+        label: Titre
+        widget: string
+        i18n: true
+      - name: gram
+        label: Catégorie
+        widget: string
+        hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+        i18n: true
+      - name: phon
+        label: Phonétique
+        widget: string
+        hint: Prononciation en alphabet phonétique, entre barres obliques
+        i18n: true
+      - name: eq
+        label: Équivalent
+        widget: string
+        hint: Équivalent dans l'autre langue
+        i18n: true
+      - name: text
+        label: Texte de présentation
+        widget: text
+        hint: Les mots du glossaire ci-dessous y apparaissent en pointillé
+        i18n: true
+      - name: photo
+        label: Texte à la place de la photo
+        widget: string
+        i18n: true
+      - name: fig
+        label: Légende de la photo
+        widget: string
+        i18n: true
+      - name: hint
+        label: Aide sous le texte
+        widget: string
+        i18n: true
+      - name: qualifications
+        label: Titre « Diplômes »
+        widget: string
+        i18n: true
+      - name: master
+        label: Master
+        widget: string
+        i18n: true
+      - name: bachelor
+        label: Licence
+        widget: string
+        i18n: true
+      - name: tools
+        label: Titre « Outils »
+        widget: string
+        i18n: true
+      i18n: true
+    - name: gloss
+      label: Glossaire (mots en pointillé)
+      widget: list
+      fields:
+      - name: word
+        label: Mot tel qu’il apparaît dans le texte
+        widget: string
+        i18n: true
+      - name: eq
+        label: Traduction affichée dans la bulle
+        widget: string
+        i18n: true
+      - name: gram
+        label: Catégorie
+        widget: string
+        hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+        i18n: true
+      summary: '{{word}} → {{eq}}'
+      i18n: true
+    - name: trusted
+      label: Ils m’ont fait confiance
+      widget: object
+      fields:
+      - name: title
+        label: Titre
+        widget: string
+        i18n: true
+      - name: gram
+        label: Catégorie
+        widget: string
+        hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+        i18n: true
+      - name: phon
+        label: Phonétique
+        widget: string
+        hint: Prononciation en alphabet phonétique, entre barres obliques
+        i18n: true
+      - name: eq
+        label: Équivalent
+        widget: string
+        hint: Équivalent dans l'autre langue
+        i18n: true
+      - name: clients
+        label: Titre « Clients »
+        widget: string
+        i18n: true
+      - name: testimonial
+        label: Titre « Témoignage »
+        widget: string
+        i18n: true
+      - name: quote
+        label: Témoignage
+        widget: text
+        i18n: true
+      - name: note
+        label: Note sous le témoignage
+        widget: string
+        hint: ex. « Traduit de l'anglais » ; laisser vide si inutile
+        required: false
+        i18n: true
+      - name: author
+        label: Auteur
+        widget: string
+        i18n: true
+      - name: role
+        label: Fonction de l’auteur
+        widget: string
+        i18n: true
+      i18n: true
+  - name: services
+    label: Services
+    file: src/content/services/{{locale}}.yaml
+    i18n: true
+    fields:
+    - name: meta
+      label: Référencement Google
+      widget: object
+      fields:
+      - name: title
+        label: Titre de la page (onglet et Google)
+        widget: string
+        i18n: true
+      - name: description
+        label: Description (Google, ~150 caractères)
+        widget: text
+        i18n: true
+      collapsed: true
+      i18n: true
+    - name: title
+      label: Titre
+      widget: string
+      i18n: true
+    - name: gram
+      label: Catégorie
+      widget: string
+      hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+      i18n: true
+    - name: phon
+      label: Phonétique
+      widget: string
+      hint: Prononciation en alphabet phonétique, entre barres obliques
+      i18n: true
+    - name: eq
+      label: Équivalent
+      widget: string
+      hint: Équivalent dans l'autre langue
+      i18n: true
+    - name: pairs
+      label: Titre « Paires de langues »
+      widget: string
+      i18n: true
+    - name: rate
+      label: Titre « Tarif »
+      widget: string
+      i18n: true
+    - name: cta
+      label: Bouton « Demander un devis »
+      widget: string
+      i18n: true
+    - name: note
+      label: Note sous les tarifs (*)
+      widget: text
+      i18n: true
+    - name: units
+      label: Unités de prix
+      widget: object
+      fields:
+      - name: word
+        label: « mot »
+        widget: string
+        i18n: true
+      - name: minute
+        label: « minute »
+        widget: string
+        i18n: true
+      i18n: true
+    - name: items
+      label: Les trois services
+      widget: object
+      fields:
+      - name: translation
+        label: Traduction
+        widget: object
+        fields:
+        - name: name
+          label: Nom
+          widget: string
+          i18n: true
+        - name: gram
+          label: Catégorie
+          widget: string
+          hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+          i18n: true
+        - name: phon
+          label: Phonétique
+          widget: string
+          hint: Prononciation en alphabet phonétique, entre barres obliques
+          i18n: true
+        - name: eq
+          label: Équivalent
+          widget: string
+          hint: Équivalent dans l'autre langue
+          i18n: true
+        i18n: true
+      - name: subtitling
+        label: Sous-titrage
+        widget: object
+        fields:
+        - name: name
+          label: Nom
+          widget: string
+          i18n: true
+        - name: gram
+          label: Catégorie
+          widget: string
+          hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+          i18n: true
+        - name: phon
+          label: Phonétique
+          widget: string
+          hint: Prononciation en alphabet phonétique, entre barres obliques
+          i18n: true
+        - name: eq
+          label: Équivalent
+          widget: string
+          hint: Équivalent dans l'autre langue
+          i18n: true
+        i18n: true
+      - name: postediting
+        label: Post-édition
+        widget: object
+        fields:
+        - name: name
+          label: Nom
+          widget: string
+          i18n: true
+        - name: gram
+          label: Catégorie
+          widget: string
+          hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+          i18n: true
+        - name: phon
+          label: Phonétique
+          widget: string
+          hint: Prononciation en alphabet phonétique, entre barres obliques
+          i18n: true
+        - name: eq
+          label: Équivalent
+          widget: string
+          hint: Équivalent dans l'autre langue
+          i18n: true
+        i18n: true
+      i18n: true
+  - name: contact
+    label: Contact
+    file: src/content/contact/{{locale}}.yaml
+    i18n: true
+    fields:
+    - name: meta
+      label: Référencement Google
+      widget: object
+      fields:
+      - name: title
+        label: Titre de la page (onglet et Google)
+        widget: string
+        i18n: true
+      - name: description
+        label: Description (Google, ~150 caractères)
+        widget: text
+        i18n: true
+      collapsed: true
+      i18n: true
+    - name: title
+      label: Titre
+      widget: string
+      i18n: true
+    - name: gram
+      label: Catégorie
+      widget: string
+      hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+      i18n: true
+    - name: phon
+      label: Phonétique
+      widget: string
+      hint: Prononciation en alphabet phonétique, entre barres obliques
+      i18n: true
+    - name: eq
+      label: Équivalent
+      widget: string
+      hint: Équivalent dans l'autre langue
+      i18n: true
+    - name: subtitle
+      label: Phrase d’introduction
+      widget: text
+      i18n: true
+    - name: fields
+      label: Libellés des champs
+      widget: object
+      fields:
+      - name: name
+        label: Nom
+        widget: string
+        i18n: true
+      - name: email
+        label: E-mail
+        widget: string
+        i18n: true
+      - name: type
+        label: Type de demande
+        widget: string
+        i18n: true
+      - name: message
+        label: Message
+        widget: string
+        i18n: true
+      i18n: true
+    - name: choose
+      label: Choix vide de la liste
+      widget: string
+      i18n: true
+    - name: types
+      label: Types de demande (objet du mail)
+      widget: object
+      fields:
+      - name: translation
+        label: Devis traduction
+        widget: string
+        i18n: true
+      - name: subtitling
+        label: Devis sous-titrage
+        widget: string
+        i18n: true
+      - name: postediting
+        label: Devis post-édition
+        widget: string
+        i18n: true
+      - name: other
+        label: Autre
+        widget: string
+        i18n: true
+      i18n: true
+    - name: send
+      label: Bouton envoyer
+      widget: string
+      i18n: true
+    - name: sent
+      label: Message après envoi
+      widget: string
+      i18n: true
+    - name: error
+      label: Message si l’envoi échoue
+      widget: string
+      i18n: true
+    - name: thanks
+      label: Page de remerciement (envoi sans JavaScript)
+      widget: object
+      fields:
+      - name: meta
+        label: Référencement Google
+        widget: object
+        fields:
+        - name: title
+          label: Titre de la page (onglet et Google)
+          widget: string
+          i18n: true
+        - name: description
+          label: Description (Google, ~150 caractères)
+          widget: text
+          i18n: true
+        collapsed: true
+        i18n: true
+      - name: title
+        label: Titre
+        widget: string
+        i18n: true
+      - name: text
+        label: Texte
+        widget: string
+        i18n: true
+      - name: back
+        label: Lien retour
+        widget: string
+        i18n: true
+      collapsed: true
+      i18n: true
+  - name: legal
+    label: Mentions légales
+    file: src/content/legal/{{locale}}.yaml
+    i18n: true
+    fields:
+    - name: meta
+      label: Référencement Google
+      widget: object
+      fields:
+      - name: title
+        label: Titre de la page (onglet et Google)
+        widget: string
+        i18n: true
+      - name: description
+        label: Description (Google, ~150 caractères)
+        widget: text
+        i18n: true
+      collapsed: true
+      i18n: true
+    - name: title
+      label: Titre
+      widget: string
+      i18n: true
+    - name: gram
+      label: Catégorie
+      widget: string
+      hint: Catégorie grammaticale façon dictionnaire (ex. « n.f. »)
+      i18n: true
+    - name: phon
+      label: Phonétique
+      widget: string
+      hint: Prononciation en alphabet phonétique, entre barres obliques
+      i18n: true
+    - name: eq
+      label: Équivalent
+      widget: string
+      hint: Équivalent dans l'autre langue
+      i18n: true
+    - name: sections
+      label: Rubriques
+      widget: list
+      fields:
+      - name: heading
+        label: Intitulé
+        widget: string
+        i18n: true
+      - name: body
+        label: Texte
+        widget: text
+        i18n: true
+      summary: '{{heading}}'
+      i18n: true
+    - name: back
+      label: Lien retour
+      widget: string
+      i18n: true
+  - name: site
+    label: Éléments communs (menu, pied de page…)
+    file: src/content/site/{{locale}}.yaml
+    i18n: true
+    fields:
+    - name: nav
+      label: Menu
+      widget: object
+      fields:
+      - name: home
+        label: Accueil
+        widget: string
+        i18n: true
+      - name: services
+        label: Services
+        widget: string
+        i18n: true
+      - name: contact
+        label: Contact
+        widget: string
+        i18n: true
+      i18n: true
+    - name: ui
+      label: Petits textes de l’interface
+      widget: object
+      fields:
+      - name: skip
+        label: Lien « aller au contenu »
+        widget: string
+        i18n: true
+      - name: navLabel
+        label: Nom du menu (lecteurs d’écran)
+        widget: string
+        i18n: true
+      - name: langLabel
+        label: Nom du choix de langue (lecteurs d’écran)
+        widget: string
+        i18n: true
+      - name: menu
+        label: Bouton menu (mobile)
+        widget: string
+        i18n: true
+      - name: thumbsLabel
+        label: Nom de l’index alphabétique (lecteurs d’écran)
+        widget: string
+        i18n: true
+      - name: other
+        label: Abréviation de l’autre langue
+        widget: string
+        hint: ex. « angl. »
+        i18n: true
+      - name: see
+        label: « voir aussi »
+        widget: string
+        i18n: true
+      - name: ex
+        label: « ex. »
+        widget: string
+        i18n: true
+      collapsed: true
+      i18n: true
+    - name: footer
+      label: Pied de page
+      widget: object
+      fields:
+      - name: siret
+        label: Libellé SIRET
+        widget: string
+        i18n: true
+      - name: terms
+        label: Lien CGU
+        widget: string
+        i18n: true
+      - name: legal
+        label: Lien mentions légales
+        widget: string
+        i18n: true
+      i18n: true
+    - name: invite
+      label: Invite de langue
+      widget: object
+      fields:
+      - name: text
+        label: Texte de l’invite
+        widget: string
+        i18n: true
+      - name: close
+        label: Bouton fermer (lecteurs d’écran)
+        widget: string
+        i18n: true
+      collapsed: true
+      i18n: true
+    - name: notFound
+      label: Page introuvable (404)
+      widget: object
+      fields:
+      - name: title
+        label: Titre
+        widget: string
+        i18n: true
+      - name: text
+        label: Texte
+        widget: string
+        i18n: true
+      - name: back
+        label: Lien retour
+        widget: string
+        i18n: true
+      collapsed: true
+      i18n: true
+- name: business
+  label: Infos & tarifs
+  files:
+  - name: info
+    label: Coordonnées, tarifs, paires, CGU, photo
+    file: src/content/business/info.yaml
+    fields:
+    - name: name
+      label: Nom de l’activité
+      widget: string
+    - name: email
+      label: E-mail de contact
+      widget: string
+    - name: phone
+      label: Téléphone (affiché)
+      widget: string
+    - name: phoneHref
+      label: Téléphone (lien)
+      widget: string
+      hint: Format « tel:+33… » sans espaces
+    - name: siret
+      label: SIRET
+      widget: string
+    - name: cgu
+      label: CGU (PDF)
+      widget: file
+      hint: Le PDF s’ouvre dans le navigateur depuis le pied de page
+    - name: photo
+      label: Photo portrait
+      widget: image
+      required: false
+      hint: Format portrait (5×7). Vide = emplacement « Photo à venir »
+    - name: rates
+      label: Tarifs
+      widget: object
+      fields:
+      - name: translation
+        label: Traduction
+        widget: object
+        fields:
+        - name: amount
+          label: Prix en euros
+          widget: number
+          value_type: float
+          min: 0
+          step: 0.01
+        - name: unit
+          label: Unité
+          widget: select
+          options:
+          - label: par mot
+            value: word
+          - label: par minute
+            value: minute
+      - name: subtitling
+        label: Sous-titrage
+        widget: object
+        fields:
+        - name: amount
+          label: Prix en euros
+          widget: number
+          value_type: float
+          min: 0
+          step: 0.01
+        - name: unit
+          label: Unité
+          widget: select
+          options:
+          - label: par mot
+            value: word
+          - label: par minute
+            value: minute
+      - name: postediting
+        label: Post-édition
+        widget: object
+        fields:
+        - name: amount
+          label: Prix en euros
+          widget: number
+          value_type: float
+          min: 0
+          step: 0.01
+        - name: unit
+          label: Unité
+          widget: select
+          options:
+          - label: par mot
+            value: word
+          - label: par minute
+            value: minute
+    - name: pairs
+      label: Paires de langues
+      widget: object
+      fields:
+      - name: translation
+        label: Traduction
+        widget: list
+        hint: Une paire par ligne
+      - name: subtitling
+        label: Sous-titrage
+        widget: list
+        hint: Une paire par ligne
+      - name: postediting
+        label: Post-édition
+        widget: list
+        hint: Une paire par ligne
