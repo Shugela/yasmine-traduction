@@ -38,11 +38,14 @@ const ogImage = new URL('/og-image.png', site).href;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex" />}
-    <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="fr" href={alt.fr} />
-    <link rel="alternate" hreflang="en" href={alt.en} />
-    <link rel="alternate" hreflang="x-default" href={alt.xDefault} />
+    {noindex ? <meta name="robots" content="noindex" /> : (
+      <Fragment>
+        <link rel="canonical" href={canonical} />
+        <link rel="alternate" hreflang="fr" href={alt.fr} />
+        <link rel="alternate" hreflang="en" href={alt.en} />
+        <link rel="alternate" hreflang="x-default" href={alt.xDefault} />
+      </Fragment>
+    )}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={business.name} />
     <meta property="og:title" content={title} />

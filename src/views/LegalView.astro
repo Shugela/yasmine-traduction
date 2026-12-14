@@ -1,0 +1,27 @@
+---
+import Headword from '../components/Headword.astro';
+import Base from '../layouts/Base.astro';
+import { getPage } from '../lib/content';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const l = await getPage('legal', lang);
+const site = await getPage('site', lang);
+---
+<Base lang={lang} route="legal" title={l.meta.title} description={l.meta.description}>
+  <section class="entry entry--page wrap" aria-labelledby="legal-h">
+    <Headword tag="h1" id="legal-h" word={l.title} gram={l.gram} phon={l.phon} eq={l.eq} otherLabel={site.ui.other} />
+    <ol class="senses senses--legal">
+      {l.sections.map((s) => (
+        <li data-reveal>
+          <h2 class="sense__label">{s.heading}</h2>
+          <p class="def def--small">{s.body}</p>
+        </li>
+      ))}
+    </ol>
+    <a class="xref" href={localizePath('home', lang)}><span class="xref__arrow xref__arrow--back" aria-hidden="true">←</span> <span class="xref__see">{l.back}</span></a>
+  </section>
+</Base>

@@ -1,0 +1,26 @@
+---
+// Page 404 bilingue (une seule page servie pour toutes les adresses inconnues).
+import Base from '../layouts/Base.astro';
+import { getPage } from '../lib/content';
+import { localizePath } from '../lib/i18n';
+const fr = (await getPage('site', 'fr')).notFound;
+const en = (await getPage('site', 'en')).notFound;
+---
+<Base lang="fr" route="home" title={`${fr.title} / ${en.title} — AYasmine Translation`} description={`${fr.text} ${en.text}`} noindex>
+  <section class="entry entry--page wrap" aria-labelledby="nf-h">
+    <header class="entry__head" data-reveal="print">
+      <h1 class="entry__title" id="nf-h"><span class="hw">404</span></h1>
+      <p class="entry__meta"><span class="gram">{fr.title}</span><span class="phon" lang="en">{en.title}</span></p>
+    </header>
+    <ol class="senses senses--legal">
+      <li data-reveal>
+        <p class="def def--small">{fr.text}</p>
+        <a class="xref" href={localizePath('home', 'fr')}><span class="xref__arrow xref__arrow--back" aria-hidden="true">←</span> <span class="xref__see">{fr.back}</span></a>
+      </li>
+      <li data-reveal lang="en">
+        <p class="def def--small">{en.text}</p>
+        <a class="xref" href={localizePath('home', 'en')}><span class="xref__arrow xref__arrow--back" aria-hidden="true">←</span> <span class="xref__see">{en.back}</span></a>
+      </li>
+    </ol>
+  </section>
+</Base>
