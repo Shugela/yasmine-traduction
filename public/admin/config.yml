@@ -1,9 +1,9 @@
 # Interface d'édition de Yasmine (Sveltia CMS) : https://<domaine>/admin/
 # Connexion GitHub via l'OAuth intégré de Netlify (voir README.md).
-# OWNER/REPO : à remplacer par le dépôt GitHub au moment de la mise en ligne.
+# Dépôt GitHub : Shugela/yasmine-traduction (branche main).
 backend:
   name: github
-  repo: OWNER/REPO
+  repo: Shugela/yasmine-traduction
   branch: main
 locale: fr
 media_folder: public/uploads

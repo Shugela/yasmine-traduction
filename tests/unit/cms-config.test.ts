@@ -41,6 +41,10 @@ describe('Sveltia CMS config', () => {
     expect(config.backend.name).toBe('github');
     expect(locales).toEqual(['fr', 'en']);
   });
+  it('points at the real GitHub repository on the main branch (not a placeholder)', () => {
+    expect(config.backend.repo).toBe('Shugela/yasmine-traduction');
+    expect(config.backend.branch).toBe('main');
+  });
 
   const entries: FileEntry[] = (config?.collections ?? []).flatMap((c: Collection) => c.files ?? []);
   it('declares a file entry for every content file', () => {
