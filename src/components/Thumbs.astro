@@ -38,7 +38,7 @@ const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
       const isCur = active && t.key === cur;
       return (
         <li style={`--n:${n}`} data-on={t.on} data-key={t.key} data-current={isCur ? '' : undefined} aria-hidden={active ? undefined : 'true'}>
-          <a class="tab" href={t.href} aria-label={t.label} tabindex={active ? undefined : -1} aria-current={isCur ? 'page' : undefined}>{letter}</a>
+          <a class="tab" href={t.href} aria-label={t.label} tabindex={active ? undefined : -1} aria-current={isCur ? 'page' : undefined}>{letter}{active && <span class="tab__label" aria-hidden="true">{t.label}</span>}</a>
         </li>
       );
     })}

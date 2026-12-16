@@ -12,7 +12,7 @@ const site = defineCollection({
   loader: from('site'),
   schema: z
     .object({
-      nav: z.object({ home: text, services: text, contact: text }).strict(),
+      nav: z.object({ home: text, about: text, services: text, contact: text }).strict(),
       ui: z
         .object({ skip: text, navLabel: text, langLabel: text, menu: text, thumbsLabel: text, other: text, see: text, ex: text })
         .strict(),

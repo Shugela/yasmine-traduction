@@ -19,6 +19,9 @@ export function init(): () => void {
       burger.focus();
     }
   }, opts);
+  menu.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('a')) setMenu(false);
+  }, opts);
   mq.addEventListener('change', () => setMenu(false), opts);
   setMenu(false);
   return () => ac.abort();

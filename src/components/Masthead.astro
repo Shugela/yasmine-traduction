@@ -10,19 +10,20 @@ interface Props {
 }
 const { lang, route } = Astro.props;
 const site = await getPage('site', lang);
-const nav: { key: RouteKey; label: string }[] = [
-  { key: 'home', label: site.nav.home },
-  { key: 'services', label: site.nav.services },
-  { key: 'contact', label: site.nav.contact },
-];
 const current = route === 'thanks' ? 'contact' : route;
+const nav: { href: string; label: string; current: boolean }[] = [
+  { href: localizePath('home', lang), label: site.nav.home, current: current === 'home' },
+  { href: `${localizePath('home', lang)}#about`, label: site.nav.about, current: false },
+  { href: localizePath('services', lang), label: site.nav.services, current: current === 'services' },
+  { href: localizePath('contact', lang), label: site.nav.contact, current: current === 'contact' },
+];
 ---
 <header class="mast">
   <a class="mast__mono" href={localizePath('home', lang)}><Image src={monogram} alt="AYasmine Translation" width={46} height={44} loading="eager" /></a>
   <nav class="mast__nav" id="menu" aria-label={site.ui.navLabel}>
     <ul>
       {nav.map((n) => (
-        <li><a href={localizePath(n.key, lang)} aria-current={n.key === current ? 'page' : undefined}>{n.label}</a></li>
+        <li><a href={n.href} aria-current={n.current ? 'page' : undefined}>{n.label}</a></li>
       ))}
     </ul>
   </nav>
