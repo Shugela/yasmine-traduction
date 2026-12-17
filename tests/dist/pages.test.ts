@@ -74,3 +74,15 @@ describe('contact form', () => {
     }
   });
 });
+
+describe('admin uploads', () => {
+  const home = read('/');
+  it('shows the portrait chosen in the admin instead of the placeholder', () => {
+    expect(home).toMatch(/<div class="about__photo about__photo--set">\s*<img /);
+  });
+  it('links the terms of sale to a PDF that exists in the built site', () => {
+    const href = home.match(/<a href="([^"]+\.pdf)"/i)?.[1] ?? '';
+    expect(href).not.toBe('');
+    expect(existsSync(`dist${href}`)).toBe(true);
+  });
+});

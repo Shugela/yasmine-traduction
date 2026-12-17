@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import signature from '../assets/monogram-signature.png';
 import { getBusiness, getPage } from '../lib/content';
 import { localizePath, type Lang } from '../lib/i18n';
+import { resolveUpload } from '../lib/upload';
 
 interface Props {
   lang: Lang;
@@ -10,6 +11,7 @@ interface Props {
 const { lang } = Astro.props;
 const site = await getPage('site', lang);
 const b = await getBusiness();
+const cgu = resolveUpload(b.cgu, import.meta.glob<string>('/src/assets/uploads/*.{pdf,PDF}', { eager: true, query: '?url', import: 'default' }));
 ---
 <footer class="colophon">
   <div class="colophon__in">
@@ -20,7 +22,7 @@ const b = await getBusiness();
     </address>
     <p class="colophon__siret"><span>{site.footer.siret}</span> <span class="num">{b.siret}</span></p>
     <ul class="colophon__links">
-      <li><a href={b.cgu} target="_blank" rel="noopener">{site.footer.terms}</a></li>
+      <li><a href={cgu} target="_blank" rel="noopener">{site.footer.terms}</a></li>
       <li><a href={localizePath('legal', lang)}>{site.footer.legal}</a></li>
     </ul>
   </div>

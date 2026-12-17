@@ -13,4 +13,7 @@ describe('findPhoto', () => {
     expect(findPhoto('', modules)).toBeNull();
     expect(findPhoto('/src/assets/uploads/other.jpg', modules)).toBeNull();
   });
+  it('finds the photo by file name when the admin recorded another folder', () => {
+    expect(findPhoto('/uploads/yasmine.jpg', modules)).toBe(img);
+  });
 });

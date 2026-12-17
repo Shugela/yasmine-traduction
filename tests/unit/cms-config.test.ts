@@ -45,6 +45,10 @@ describe('Sveltia CMS config', () => {
     expect(config.backend.repo).toBe('Shugela/yasmine-traduction');
     expect(config.backend.branch).toBe('main');
   });
+  it('stores every upload in the folder the site reads (photo optimised, PDF published)', () => {
+    expect(config.media_folder).toBe('src/assets/uploads');
+    expect(config.public_folder).toBe('/src/assets/uploads');
+  });
 
   const entries: FileEntry[] = (config?.collections ?? []).flatMap((c: Collection) => c.files ?? []);
   it('declares a file entry for every content file', () => {

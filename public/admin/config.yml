@@ -6,8 +6,8 @@ backend:
   repo: Shugela/yasmine-traduction
   branch: main
 locale: fr
-media_folder: public/uploads
-public_folder: /uploads
+media_folder: src/assets/uploads
+public_folder: /src/assets/uploads
 i18n:
   structure: multiple_files
   locales:
@@ -662,8 +662,6 @@ collections:
       label: Photo portrait
       widget: image
       required: false
-      media_folder: /src/assets/uploads
-      public_folder: /src/assets/uploads
       hint: Format portrait (5×7). Le site la compresse automatiquement. Vide = emplacement « Photo à venir »
     - name: rates
       label: Tarifs

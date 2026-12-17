@@ -7,5 +7,9 @@ import type { ImageMetadata } from 'astro';
 export function findPhoto(value: string, modules: Record<string, { default: ImageMetadata }>): ImageMetadata | null {
   if (!value) return null;
   const key = value.startsWith('/') ? value : `/${value}`;
-  return modules[key]?.default ?? null;
+  if (modules[key]) return modules[key].default;
+  // L'admin a pu enregistrer un autre dossier : on retrouve l'image par son nom de fichier.
+  const name = key.slice(key.lastIndexOf('/') + 1);
+  const match = Object.keys(modules).find((k) => k.endsWith(`/${name}`));
+  return match ? modules[match].default : null;
 }

@@ -3,8 +3,8 @@ email: ayasminetranslation@gmail.com
 phone: (+33) 7 49 45 04 67
 phoneHref: tel:+33749450467
 siret: 919 892 448 00029
-cgu: /uploads/Yasmine-Anouar-Translations-General-Terms-of-Sale.pdf
-photo: /uploads/FullSizeRender.jpeg
+cgu: /src/assets/uploads/Yasmine-Anouar-Translations-General-Terms-of-Sale.pdf
+photo: /src/assets/uploads/FullSizeRender.jpeg
 rates:
   translation:
     amount: 0.08

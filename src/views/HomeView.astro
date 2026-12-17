@@ -31,7 +31,7 @@ const contact = await getPage('contact', lang);
 const business = await getBusiness();
 const other = otherLang(lang);
 const logo = lang === 'fr' ? logoFr : logoEn;
-const photo = findPhoto(business.photo, import.meta.glob<{ default: ImageMetadata }>('/src/assets/uploads/*.{jpg,jpeg,png,webp,avif}', { eager: true }));
+const photo = findPhoto(business.photo, import.meta.glob<{ default: ImageMetadata }>('/src/assets/uploads/*.{jpg,jpeg,png,webp,avif,JPG,JPEG,PNG,WEBP,AVIF}', { eager: true }));
 const tools = [
   { src: toolTrados, alt: 'RWS Trados' },
   { src: toolSw, alt: 'Subtitle Workshop' },
