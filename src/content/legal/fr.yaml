@@ -1,17 +1,17 @@
 meta:
-  title: "Mentions légales — AYasmine Translation"
-  description: "Mentions légales du site AYasmine Translation : éditrice, hébergement, propriété intellectuelle et données personnelles."
-title: "Mentions légales"
-gram: "n.f. pl."
-phon: "/mɑ̃.sjɔ̃ le.ɡal/"
-eq: "legal mentions"
+  title: Mentions légales — AYasmine Translation
+  description: 'Mentions légales du site AYasmine Translation : éditrice, hébergement, propriété intellectuelle et données personnelles.'
+title: Mentions légales
+gram: n.f. pl.
+phon: /mɑ̃.sjɔ̃ le.ɡal/
+eq: legal mentions
 sections:
-  - heading: "Éditrice du site"
-    body: "AYasmine Translation, entreprise individuelle. [Nom complet à compléter]. [Adresse à compléter]. SIRET : 919 892 448 00029. Contact : ayasminetranslation@gmail.com."
-  - heading: "Hébergement"
-    body: "[Nom de l'hébergeur, adresse et téléphone à compléter]."
-  - heading: "Propriété intellectuelle"
-    body: "Les textes, le logo et les visuels de ce site sont la propriété d'AYasmine Translation, sauf les logos des clients et des logiciels, qui appartiennent à leurs détenteurs respectifs."
-  - heading: "Données personnelles"
-    body: "Les informations envoyées via le formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni revendues. Vous pouvez demander leur suppression à tout moment par e-mail. Ce site ne dépose aucun cookie de suivi."
-back: "Retour à l'accueil"
+  - heading: Éditrice du site
+    body: 'AYasmine Translation, entreprise individuelle. Yasmine ANOUAR. 39 rue des Sansonnières, 45000 ORLEANS. SIRET : 919 892 448 00029. Contact : ayasminetranslation@gmail.com.'
+  - heading: Hébergement
+    body: "Ce site web est mis à disposition par Netlify, Inc., dont le siège social est situé au 101 2nd Street, San Francisco, CA 94105. Vous pouvez nous contacter en envoyant un courrier à l'adresse suivante : 101 2nd Street, San Francisco, CA 94105-2239, à l'attention du service juridique de Netlify, ou en nous envoyant un e-mail à l'adresse support@netlify.com"
+  - heading: Propriété intellectuelle
+    body: Les textes, le logo et les visuels de ce site sont la propriété d'AYasmine Translation, sauf les logos des clients et des logiciels, qui appartiennent à leurs détenteurs respectifs.
+  - heading: Données personnelles
+    body: Les informations envoyées via le formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni revendues. Vous pouvez demander leur suppression à tout moment par e-mail. Ce site ne dépose aucun cookie de suivi.
+back: Retour à l'accueil

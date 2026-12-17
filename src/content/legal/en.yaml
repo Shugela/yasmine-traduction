@@ -1,17 +1,17 @@
 meta:
-  title: "Legal mentions — AYasmine Translation"
-  description: "Legal mentions of the AYasmine Translation website: publisher, hosting, intellectual property and personal data."
-title: "Legal mentions"
-gram: "n. pl."
-phon: "/ˈliː.ɡəl ˈmen.ʃənz/"
-eq: "mentions légales, n.f. pl."
+  title: Legal mentions — AYasmine Translation
+  description: 'Legal mentions of the AYasmine Translation website: publisher, hosting, intellectual property and personal data.'
+title: Legal mentions
+gram: n. pl.
+phon: /ˈliː.ɡəl ˈmen.ʃənz/
+eq: mentions légales, n.f. pl.
 sections:
-  - heading: "Site publisher"
-    body: "AYasmine Translation, sole proprietorship. [Full name to be completed]. [Address to be completed]. SIRET: 919 892 448 00029. Contact: ayasminetranslation@gmail.com."
-  - heading: "Hosting"
-    body: "[Host name, address and phone number to be completed]."
-  - heading: "Intellectual property"
-    body: "The texts, logo and visuals of this site belong to AYasmine Translation, except client and software logos, which belong to their respective owners."
-  - heading: "Personal data"
-    body: "Information sent through the contact form is only used to answer your request. It is never shared or sold. You can ask for its deletion at any time by email. This site sets no tracking cookies."
-back: "Back to home"
+  - heading: Site publisher
+    body: 'AYasmine Translation, sole proprietorship. Yasmine ANOUAR. 39 rue des Sansonnières, 45000 ORLEANS. SIRET: 919 892 448 00029. Contact: ayasminetranslation@gmail.com.'
+  - heading: Hosting
+    body: 'The Website is offered by Netlify, Inc., located at 101 2nd Street, San Francisco, CA 94105. You may contact us by sending correspondence to 101 2nd Street, San Francisco, CA 94105-2239, Attn: Netlify Legal dept, or by emailing us at support@netlify.com'
+  - heading: Intellectual property
+    body: The texts, logo and visuals of this site belong to AYasmine Translation, except client and software logos, which belong to their respective owners.
+  - heading: Personal data
+    body: Information sent through the contact form is only used to answer your request. It is never shared or sold. You can ask for its deletion at any time by email. This site sets no tracking cookies.
+back: Back to home
