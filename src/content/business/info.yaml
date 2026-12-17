@@ -1,15 +1,31 @@
-name: "AYasmine Translation"
-email: "ayasminetranslation@gmail.com"
-phone: "(+33) 7 49 45 04 67"
-phoneHref: "tel:+33749450467"
-siret: "919 892 448 00029"
-cgu: "/cgu.pdf"
-photo: ""
+name: AYasmine Translation
+email: ayasminetranslation@gmail.com
+phone: (+33) 7 49 45 04 67
+phoneHref: tel:+33749450467
+siret: 919 892 448 00029
+cgu: /uploads/Yasmine-Anouar-Translations-General-Terms-of-Sale.pdf
+photo: /uploads/FullSizeRender.jpeg
 rates:
-  translation: { amount: 0.08, unit: word }
-  subtitling: { amount: 10, unit: minute }
-  postediting: { amount: 0.04, unit: word }
+  translation:
+    amount: 0.08
+    unit: word
+  subtitling:
+    amount: 10
+    unit: minute
+  postediting:
+    amount: 0.04
+    unit: word
 pairs:
-  translation: ["EN (US) → FR", "EN (UK) → FR", "FR → EN (US)", "FR → EN (UK)"]
-  subtitling: ["EN (US) → FR", "EN (UK) → FR", "FR → EN (US)", "FR → EN (UK)"]
-  postediting: ["EN (US) / EN (UK)", "& FR"]
+  translation:
+    - EN (US) → FR
+    - EN (UK) → FR
+    - FR → EN (US)
+    - FR → EN (UK)
+  subtitling:
+    - EN (US) → FR
+    - EN (UK) → FR
+    - FR → EN (US)
+    - FR → EN (UK)
+  postediting:
+    - EN (US) / EN (UK)
+    - FR
