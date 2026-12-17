@@ -1,41 +1,57 @@
 meta:
-  title: "AYasmine Translation — Traduction, sous-titrage, adaptation"
+  title: AYasmine Translation — Traduction, sous-titrage, adaptation
   description: "Yasmine, traductrice anglais-français diplômée d'un master : traduction, sous-titrage et post-édition EN ⇄ FR. Devis rapide et tarifs clairs."
-h1: "AYasmine Translation — traductrice anglais-français, sous-titrage et post-édition"
-logoAlt: "AYasmine Traduction"
+h1: AYasmine Translation — traductrice anglais-français, sous-titrage et post-édition
+logoAlt: AYasmine Traduction
 hero:
-  tagline: "Traduction – Sous-titrage – Adaptation"
-  scroll: "Découvrir"
+  tagline: Traduction – Sous-titrage – Adaptation
+  scroll: Découvrir
 about:
-  title: "À propos"
-  gram: "loc. adv."
-  phon: "/a pʁɔ.po/"
-  eq: "about me"
-  text: "Je suis une traductrice passionnée. Mon amour des langues me pousse à être très méticuleuse. Je suis aussi très flexible : au fil des années, je me suis essayée à de nombreux types de documents, en particulier pendant mes études, ce qui m'a donné de solides compétences de recherche et l'envie de m'attaquer à presque n'importe quel sujet. Je suis très attentive aux détails et je m'attache à faire passer le message avec précision, clarté et sensibilité culturelle."
-  photo: "Photo à venir"
-  fig: "fig. 1"
-  hint: "Mots en pointillé : survolez-les pour leur équivalent anglais"
-  qualifications: "Diplômes"
-  master: "Master Traduction et communication multilingue"
-  bachelor: "Licence Langues étrangères appliquées"
-  tools: "Outils"
+  title: À propos
+  gram: loc. adv.
+  phon: /a pʁɔ.po/
+  eq: about me
+  text: Traductrice passionnée basée à Orléans, mon amour des langues me pousse à être méticuleuse dans mon travail. Je m’adapte également très facilement. Au fil des années, je me suis essayée à énormément de différents types de documents pendant mes études puis lors de mon parcours professionnel, ce qui m’a permis de développer des compétences de recherche solides et l’envie de m’attaquer à n’importe quel sujet. Je suis très attentive aux détails et je me focalise sur une traduction qui saura faire passer le message avec précision, clarté, et sensibilité culturelle.
+  photo: Photo à venir
+  fig: fig. 1
+  hint: 'Mots en pointillé : survolez-les pour leur équivalent anglais'
+  qualifications: Diplômes
+  master: Master Traduction et communication multilingue
+  bachelor: Licence Langues étrangères appliquées
+  tools: Outils
 gloss:
-  - { word: "traductrice", eq: "translator", gram: "n." }
-  - { word: "méticuleuse", eq: "meticulous", gram: "adj." }
-  - { word: "compétences de recherche", eq: "research skills", gram: "n. pl." }
-  - { word: "précision", eq: "precision", gram: "n." }
-  - { word: "clarté", eq: "clarity", gram: "n." }
-  - { word: "sensibilité culturelle", eq: "cultural awareness", gram: "n." }
-  - { word: "rigueur", eq: "diligence", gram: "n." }
-  - { word: "professionnalisme", eq: "professionalism", gram: "n." }
+  - word: traductrice
+    eq: translator
+    gram: n.
+  - word: méticuleuse
+    eq: meticulous
+    gram: adj.
+  - word: compétences de recherche
+    eq: research skills
+    gram: n. pl.
+  - word: précision
+    eq: precision
+    gram: n.
+  - word: clarté
+    eq: clarity
+    gram: n.
+  - word: sensibilité culturelle
+    eq: cultural awareness
+    gram: n.
+  - word: rigueur
+    eq: diligence
+    gram: n.
+  - word: professionnalisme
+    eq: professionalism
+    gram: n.
 trusted:
-  title: "Ils m'ont fait confiance"
-  gram: "loc. verb."
-  phon: "/il mɔ̃ fɛ kɔ̃.fjɑ̃s/"
-  eq: "they trusted me"
-  clients: "Clients"
-  testimonial: "Témoignage"
-  quote: "« Yasmine était chargée de missions de révision, de traduction et d'analyse. Elle a assumé ses responsabilités avec très peu d'encadrement. Le poste demandait de la recherche et la capacité de travailler en autonomie. Réussir à ce poste exigeait un engagement fort, de la rigueur et du sérieux, des qualités dont Yasmine a largement fait preuve. Je suis heureux de la recommander et je peux témoigner non seulement de ses compétences en révision et en traduction, mais aussi de son éthique de travail, de sa culture et de son professionnalisme. »"
-  note: "Traduit de l'anglais"
-  author: "Steve Dawn"
-  role: "Regional Editor Supervisor & Managing Editor, Discovery Publisher"
+  title: Ils m'ont fait confiance
+  gram: loc. verb.
+  phon: /il mɔ̃ fɛ kɔ̃.fjɑ̃s/
+  eq: they trusted me
+  clients: Clients
+  testimonial: Témoignage
+  quote: « Yasmine était chargée de tâches de révision, de traduction et d'analyse. Elle s’acquittait de ses responsabilités professionnelles avec très peu de supervision. Ce poste exigeait des recherches, ainsi que la capacité de travailler en autonomie. La réussite à ce poste demandait un engagement fort, de la rigueur et du sérieux, qualités dont Yasmine a largement fait preuve. Je suis ravi de recommander Yasmine et je peux témoigner non seulement de ses compétences en révision et en traduction, mais aussi de son éthique de travail, de son niveau de culture générale et de son professionnalisme »
+  note: Traduit de l'anglais par mes soins
+  author: Steve Dawn
+  role: Regional Editor Supervisor & Managing Editor, Discovery Publisher

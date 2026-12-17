@@ -1,41 +1,57 @@
 meta:
-  title: "AYasmine Translation — Translation, subtitling, adaptation"
-  description: "Yasmine, English-French translator with a Masters in Translation: translation, subtitling and post-editing EN ⇄ FR. Quick quotes, clear rates."
-h1: "AYasmine Translation — English-French translator, subtitling and post-editing"
-logoAlt: "AYasmine Translation"
+  title: AYasmine Translation — Translation, subtitling, adaptation
+  description: 'Yasmine, English-French translator with a Masters in Translation: translation, subtitling and post-editing EN ⇄ FR. Quick quotes, clear rates.'
+h1: AYasmine Translation — English-French translator, subtitling and post-editing
+logoAlt: AYasmine Translation
 hero:
-  tagline: "Translation – Subtitling – Adaptation"
-  scroll: "Discover"
+  tagline: Translation – Subtitling – Adaptation
+  scroll: Discover
 about:
-  title: "About me"
-  gram: "phr."
-  phon: "/əˈbaʊt miː/"
-  eq: "à propos"
-  text: "I am a passion-driven translator. My love for languages pushes me to be very meticulous. I am also very flexible. Over the years, I have tried my hands at many different types of documents, especially during my academic studies, which has resulted in great research skills and the eagerness to tackle almost any subject. I pay great attention to detail and focus on getting the message across with precision, clarity, and cultural awareness."
-  photo: "Photo coming soon"
-  fig: "fig. 1"
-  hint: "Dotted words: hover or focus them for their French equivalent"
-  qualifications: "Qualifications"
-  master: "Masters in Translation and Multilingual Communication"
-  bachelor: "Bachelors in Applied Foreign Languages"
-  tools: "Tools"
+  title: About me
+  gram: phr.
+  phon: /əˈbaʊt miː/
+  eq: à propos
+  text: As a passion-driven translator based in Orléans (France), my love for languages pushes me to be very meticulous and highly flexible. Over the years, I have tried my hand at many different types of documents, both during my academic studies and throughout my subsequent career, thereby developing strong research skills and an eagerness to tackle any subject. I pay great attention to detail and focus on getting the message across with precision, clarity, and cultural awareness.
+  photo: Photo coming soon
+  fig: fig. 1
+  hint: 'Dotted words: hover or focus them for their French equivalent'
+  qualifications: Qualifications
+  master: Masters in Translation and Multilingual Communication
+  bachelor: Bachelors in Applied Foreign Languages
+  tools: Tools
 gloss:
-  - { word: "translator", eq: "traductrice", gram: "n.f." }
-  - { word: "meticulous", eq: "méticuleuse", gram: "adj." }
-  - { word: "research skills", eq: "compétences de recherche", gram: "n.f. pl." }
-  - { word: "precision", eq: "précision", gram: "n.f." }
-  - { word: "clarity", eq: "clarté", gram: "n.f." }
-  - { word: "cultural awareness", eq: "sensibilité culturelle", gram: "n.f." }
-  - { word: "diligence", eq: "rigueur", gram: "n.f." }
-  - { word: "professionalism", eq: "professionnalisme", gram: "n.m." }
+  - word: translator
+    eq: traductrice
+    gram: n.f.
+  - word: meticulous
+    eq: méticuleuse
+    gram: adj.
+  - word: research skills
+    eq: compétences de recherche
+    gram: n.f. pl.
+  - word: precision
+    eq: précision
+    gram: n.f.
+  - word: clarity
+    eq: clarté
+    gram: n.f.
+  - word: cultural awareness
+    eq: sensibilité culturelle
+    gram: n.f.
+  - word: diligence
+    eq: rigueur
+    gram: n.f.
+  - word: professionalism
+    eq: professionnalisme
+    gram: n.m.
 trusted:
-  title: "They trusted me"
-  gram: "phr."
-  phon: "/ðeɪ ˈtrʌs.tɪd miː/"
-  eq: "ils m’ont fait confiance"
-  clients: "Clients"
-  testimonial: "Testimonial"
-  quote: "“Yasmine was responsible for editing, translation, and analysis tasks. Yasmine fulfilled employment responsibilities with little supervision. The position required research, as well as the ability to work autonomously. Success in this position depended upon strong commitment, diligence and seriousness, which were largely met by Yasmine. I am glad to act as a referral to Yasmine and can speak for not only her editing and translation skills, but also her work ethic, literacy, and professionalism.”"
-  note: ""
-  author: "Steve Dawn"
-  role: "Regional Editor Supervisor & Managing Editor at Discovery Publisher"
+  title: They trusted me
+  gram: phr.
+  phon: /ðeɪ ˈtrʌs.tɪd miː/
+  eq: ils m’ont fait confiance
+  clients: Clients
+  testimonial: Testimonial
+  quote: “Yasmine was responsible for editing, translation, and analysis tasks. Yasmine fulfilled employment responsibilities with little supervision. The position required research, as well as the ability to work autonomously. Success in this position depended upon strong commitment, diligence and seriousness, which were largely met by Yasmine. I am glad to act as a referral to Yasmine and can speak for not only her editing and translation skills, but also her work ethic, literacy, and professionalism.”
+  note: ''
+  author: Steve Dawn
+  role: Regional Editor Supervisor & Managing Editor at Discovery Publisher
